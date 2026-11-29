@@ -1052,25 +1052,6 @@ Homepage: https://nextcloud.com/desktop/
 Description: Nextcloud desktop synchronization client
 
 Package: opencode
-Version: 2.2.5
-Architecture: amd64
-Maintainer: OpenCode <hello@opencode.ai>
-Installed-Size: 766161
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./opencode_2.2.5_amd64.deb
-Size: 2212
-MD5sum: 0647bbc827c02fef93baddb87a1b96ba
-SHA1: d560cfd1e8ae28a40f20d464141235fd63229b63
-SHA256: b5ee8b32b04550ad904bba16af34a1371c28c67f4c416fa37b65476a92ce6c13
-Section: default
-Priority: optional
-Homepage: https://opencode.ai
-Description: The open source coding agent.
-License: MIT
-Vendor: OpenCode <hello@opencode.ai>
-
-Package: opencode
 Version: 2.4.1
 Architecture: amd64
 Maintainer: OpenCode <hello@opencode.ai>
@@ -1101,6 +1082,25 @@ Size: 2494
 MD5sum: 9a4294b98284b7ebf15793ec2bb19c19
 SHA1: 7f915819e182bcc6408f1da06751bc61f77b73d5
 SHA256: fa25667b6591a8807fa22e82018443d71e930483ced97ac8d40f0b7b3cd5e4a1
+Section: default
+Priority: optional
+Homepage: https://opencode.ai
+Description: The open source coding agent.
+License: MIT
+Vendor: OpenCode <hello@opencode.ai>
+
+Package: opencode
+Version: 2.4.3
+Architecture: amd64
+Maintainer: OpenCode <hello@opencode.ai>
+Installed-Size: 807405
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./opencode_2.4.3_amd64.deb
+Size: 2496
+MD5sum: 381b74cc2f7b3c4b81b24ac9aaccfa7c
+SHA1: 9fe5773ca64f4a5e5031b57c113d0ff0fec52c81
+SHA256: 4d787b1d38e0f3d3d6f5e4beb23108c56e1b8b8e2387fbc3905f479f31b5ad7f
 Section: default
 Priority: optional
 Homepage: https://opencode.ai
