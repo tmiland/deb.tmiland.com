@@ -51,6 +51,7 @@ The software below can be installed, updated and removed using this repository:
 | [<img src="./img/github.png" align="top" width="20" />](https://github.com/muesli/duf) | `duf` | <i>Disk Usage/Free Utility</i> |
 | [<img src="./img/github.png" align="top" width="20" />](https://github.com/junegunn/fzf) | `fzf` | <i>Command-line fuzzy finder</i> |
 | [<img src="./img/github.png" align="top" width="20" />](https://github.com/desktop-plus/desktop-plus) | `github-desktop` | <i>GitHub Desktop fork with advanced functionality and improvements.</i> |
+| [<img src="./img/github.png" align="top" width="20" />](https://github.com/tmiland/GNU-IceCat) | `gnu-icecat` | <i>GNU version of the Firefox browser, built from the gnuzilla source tree</i> |
 | [<img src="./img/github.png" align="top" width="20" />](https://github.com/block/goose) | `goose` | <i>Goose App</i> |
 | [<img src="./img/github.png" align="top" width="20" />](https://github.com/gohugoio/hugo) | `hugo` | <i>A fast and flexible Static Site Generator written in Go.</i> |
 | [<img src="./img/github.png" align="top" width="20" />](https://github.com/vercel/hyper) | `hyper` | <i>A terminal built on web technologies</i> |

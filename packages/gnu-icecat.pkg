@@ -1,0 +1,8 @@
+# GNU IceCat: built from the gnuzilla source tree by tmiland/GNU-IceCat's
+# build.sh (see its README). Release assets carry the full version
+# (153.8.0-1gnu1); the engine derives 153.8.0 from the filename, so a gnuN
+# revision bump of the same Firefox version needs: update-repo.sh --force gnu-icecat
+repo = 'tmiland/GNU-IceCat'
+asset = 'gnu-icecat-[0-9.]*-[0-9]*gnu[0-9]*-linux-amd64\.deb$'
+keep_versions = 3
+summary = 'GNU IceCat is the GNU version of the Firefox browser, built from source'
