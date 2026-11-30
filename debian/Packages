@@ -653,20 +653,6 @@ Description: Goose App
  Goose App
 
 Package: hugo
-Version: 0.169.0
-Architecture: amd64
-Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
-Installed-Size: 59276
-Filename: ./hugo_0.169.0_amd64.deb
-Size: 21988096
-MD5sum: da01032c77588782ef49c5adf5ae4458
-SHA1: a2b3232432fc85a3ace4f80c938dd3b250a1f292
-SHA256: 1bdd08d3e2e6a093261360eacbd70f7bbd88eb0c53c578eff1531400555d4a94
-Priority: optional
-Homepage: https://github.com/gohugoio/hugo
-Description: A fast and flexible Static Site Generator written in Go.
-
-Package: hugo
 Version: 0.170.0
 Architecture: amd64
 Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
@@ -690,6 +676,20 @@ Size: 22188678
 MD5sum: 0ce699373fb1247230688524b011ca27
 SHA1: 1b5a175285dea7b326f8a876f09e02211951a717
 SHA256: df49c8227fd5e97580d1b017850e03895f730e07cb65f9f7599d4e14331d33b4
+Priority: optional
+Homepage: https://github.com/gohugoio/hugo
+Description: A fast and flexible Static Site Generator written in Go.
+
+Package: hugo
+Version: 0.171.0
+Architecture: amd64
+Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
+Installed-Size: 59920
+Filename: ./hugo_0.171.0_amd64.deb
+Size: 22255806
+MD5sum: de401bf7d80784f49768154a7535a7af
+SHA1: 211513a7032f61ad78a473ed54a9197799f88422
+SHA256: 6b1413e87fb2fbb482f172546f7adf869ee5701a736249b01d5d95da4243453a
 Priority: optional
 Homepage: https://github.com/gohugoio/hugo
 Description: A fast and flexible Static Site Generator written in Go.
@@ -1233,30 +1233,6 @@ Description: general markup converter
   external programs such as pdflatex or wkhtmltopdf).
 
 Package: pixelflasher
-Version: 10.5.0.0
-Architecture: amd64
-Maintainer: Tommy Miland <tmiland@tmiland.com>
-Installed-Size: 164808
-Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
- libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
- libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
- libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
- libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
- libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
- libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
- libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
-Recommends: android-sdk-platform-tools
-Filename: ./pixelflasher_10.5.0.0_amd64.deb
-Size: 2336
-MD5sum: 98d5382de313c204085ddc15857a4150
-SHA1: 7b62fe960c6fff05029d09b57292eaa2108c0132
-SHA256: 050e064453470beb9c3dac850beb40fe985b8c1616b2e18c4ba678c3708dec0d
-Section: utils
-Priority: optional
-Homepage: https://github.com/badabing2005/PixelFlasher
-Description: Android firmware flashing GUI for Pixel devices
-
-Package: pixelflasher
 Version: 10.5.1.0
 Architecture: amd64
 Maintainer: Tommy Miland <tmiland@tmiland.com>
@@ -1299,6 +1275,30 @@ Size: 2332
 MD5sum: d9296488bf1a713ecbb14633379340b5
 SHA1: 0001c6496ca0fedc6bbb48eb85d6a0567b8f3486
 SHA256: 3df2bbe553917d9fb737aa72fdcb0d5b2bfac961f162a797679b54a4b1402c49
+Section: utils
+Priority: optional
+Homepage: https://github.com/badabing2005/PixelFlasher
+Description: Android firmware flashing GUI for Pixel devices
+
+Package: pixelflasher
+Version: 11.0.0.0
+Architecture: amd64
+Maintainer: Tommy Miland <tmiland@tmiland.com>
+Installed-Size: 164888
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
+ libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
+ libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
+ libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
+ libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
+ libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
+ libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
+ libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
+Recommends: android-sdk-platform-tools
+Filename: ./pixelflasher_11.0.0.0_amd64.deb
+Size: 2328
+MD5sum: bb4936580aba4880e99c6e31cc8e6458
+SHA1: c3053abd7cf316e4c2a99b95b67b4604db390b43
+SHA256: 9b3a59a18a85ebfdb4bcf2c1bb1c7e7fed2fe21f92b3087b80020a01d6d90049
 Section: utils
 Priority: optional
 Homepage: https://github.com/badabing2005/PixelFlasher
