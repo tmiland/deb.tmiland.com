@@ -44,6 +44,20 @@ deb_download() {
       return 1
   fi
   mv -f "${TMP_DEB}" "${CACHE_DIR}/${FILE}"
+
+  # Verify against the release's published .sha256 when it ships one. Best
+  # effort: releases without a checksum still install, but a mismatch aborts.
+  local sha_tmp
+  sha_tmp=$(mktemp)
+  if wget --quiet -O "${sha_tmp}" "${URL}.sha256" 2>/dev/null; then
+    if ! grep -q "$(sha256sum "${CACHE_DIR}/${FILE}" | cut -d' ' -f1)" "${sha_tmp}"; then
+      echo "sha256 mismatch for ${URL} — refusing to install"
+      rm -f "${sha_tmp}" "${CACHE_DIR}/${FILE}"
+      return 1
+    fi
+    echo "sha256 verified"
+  fi
+  rm -f "${sha_tmp}"
 }
 
 deb_download "$URL" || exit 1
