@@ -122,15 +122,20 @@ even when it is already up to date, e.g. after a change to the stub `postinst`.
 
 One package is special:
 
-- **icecat** — currently **unavailable**: the package was an installer-stub that
-  downloads binaries from icecatbrowser.org at install time, and that site is down
-  (and GNU's own releases stopped in 2019). The icecat debs are therefore removed
-  from the repo until a working upstream source exists. `update-icecat.sh` remains
-  in place to re-publish it when that happens.
+- **gnu-icecat** — built from source, not repackaged: [tmiland/GNU-IceCat](https://github.com/tmiland/GNU-IceCat)
+  runs `makeicecat` on the Mozilla Firefox ESR source tree, compiles it on Debian 12
+  and publishes the resulting `.deb` as a release asset. The deb is ~100 MB, so this
+  repo serves a small install-stub that downloads the real package and verifies its
+  published `sha256` during install; the browser lands a moment after `apt` returns,
+  and the install log is `/tmp/debtmp.log`. Needs Debian 12/13 or a current
+  Ubuntu/Mint (glibc 2.36 floor).
 
-  As a free, actively maintained alternative in the same spirit (libre, privacy-
-  hardened, no telemetry), use [LibreWolf](https://librewolf.net)'s official signed
-  apt repository instead:
+  A release is only rebuilt when GNU moves `gnuzilla` forward; a `gnuN`-revision
+  rebuild of the same Firefox version is picked up with `update-repo.sh --force gnu-icecat`.
+
+  As an actively maintained alternative in the same spirit (libre, privacy-hardened,
+  no telemetry), [LibreWolf](https://librewolf.net) also has an official signed apt
+  repository:
 
   ```shell
   sudo apt update && sudo apt install extrepo -y
