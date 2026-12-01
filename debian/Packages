@@ -599,13 +599,13 @@ Package: gnu-icecat
 Version: 153.8.0-1gnu1
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Installed-Size: 301032
+Installed-Size: 301164
 Depends: libasound2 | libasound2t64, libatk1.0-0 | libatk1.0-0t64, libc6, libcairo-gobject2, libcairo2, libdbus-1-3, libfontconfig1, libfreetype6, libgcc-s1, libgdk-pixbuf-2.0-0 | libgdk-pixbuf2.0-0, libglib2.0-0 | libglib2.0-0t64, libgtk-3-0 | libgtk-3-0t64, libpango-1.0-0, libpangocairo-1.0-0, libstdc++6, libx11-6, libx11-xcb1, libxcb-shm0, libxcb1, libxcomposite1, libxcursor1, libxdamage1, libxext6, libxfixes3, libxi6, libxrandr2, libxrender1, wget, ca-certificates
 Filename: ./gnu-icecat_153.8.0_amd64.deb
-Size: 2168
-MD5sum: c84a7578713862a76feb925c69880c1c
-SHA1: ebe6e05f69a7677c3634d1a00b0b84dbd867066f
-SHA256: 4f5524dcebbe7c3f35de85b37157898e2ca875a60cd56aac702f41d5bb1c11ba
+Size: 2304
+MD5sum: 44b394f3fa71fa6e080e0466d64e6d1b
+SHA1: a278be30381b5bb29dc6a4213999cc9c11f42061
+SHA256: a7bb8676172a1feb883205c053487c97b0870834104cbb71490f37c05bdea562
 Section: web
 Priority: optional
 Homepage: https://github.com/tmiland/GNU-IceCat
