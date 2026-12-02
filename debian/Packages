@@ -954,26 +954,6 @@ Description: MangoDisk cross-platform disk space manager
  (none)
 
 Package: marktext
-Version: 0.21.2
-Architecture: amd64
-Maintainer: MarkText Contributors
-Installed-Size: 449115
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./marktext_0.21.2_amd64.deb
-Size: 2250
-MD5sum: 5bdc0d1aba8358fb8b3d10f7cf1c4704
-SHA1: a56fa1d615e3511924bba43be9887fbbd3ef96ce
-SHA256: 27316339b8dfcdad502eb532a1ce1762be06af778160cabf4f71190ac7999397
-Section: default
-Priority: optional
-Homepage: https://github.com/marktext/marktext
-Description:
-  A simple and elegant open-source markdown editor that focused on speed and usability.
-License: unknown
-Vendor: MarkText Contributors
-
-Package: marktext
 Version: 0.22.0
 Architecture: amd64
 Maintainer: MarkText Contributors
@@ -1013,23 +993,25 @@ Description:
 License: unknown
 Vendor: MarkText Contributors
 
-Package: nextcloud-desktop
-Version: 35.0.1
+Package: marktext
+Version: 0.24.0
 Architecture: amd64
-Maintainer: Tommy Miland <tmiland@tmiland.com>
-Installed-Size: 197772
-Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6, libcom-err2, libfontconfig1, libfreetype6, libx11-6, libx11-xcb1, libxcb1, libgl1, libegl1, libopengl0
-Conflicts: nextcloud-desktop-common
-Replaces: nextcloud-desktop-common
-Filename: ./nextcloud-desktop_35.0.1_amd64.deb
-Size: 1836
-MD5sum: 49b592ee97040880dbad97bd49cc6bbd
-SHA1: 6d9d4320bc4b2c677b348357e3cbeecc8b0131bc
-SHA256: d25e2e75894e446a12eaff440421e97fa329fb1474b9cd829b1227c6d8a3280e
-Section: utils
+Maintainer: MarkText Contributors
+Installed-Size: 456957
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0, libasound2t64 | libasound2, libgbm1
+Recommends: libappindicator3-1
+Filename: ./marktext_0.24.0_amd64.deb
+Size: 2878
+MD5sum: b26202b9a89936f39b2ed285b7926151
+SHA1: 405b7d4e06d7f878659a90cf99414ce685e40591
+SHA256: c5efe086f9b74bc32fc5790d532bc938b3c639d1916b5d7407155f2b7af08fe7
+Section: default
 Priority: optional
-Homepage: https://nextcloud.com/desktop/
-Description: Nextcloud desktop synchronization client
+Homepage: https://github.com/marktext/marktext
+Description:
+  A simple and elegant open-source markdown editor that focused on speed and usability.
+License: unknown
+Vendor: MarkText Contributors
 
 Package: nextcloud-desktop
 Version: 35.0.2
@@ -1062,6 +1044,24 @@ Size: 2130
 MD5sum: 723a38b172cb5b51445e22d76d997ca0
 SHA1: ff515b6efeb4be946d1f717b02b07e7dfda19111
 SHA256: 79e8c6aec4a23804d895dab961c59a9f69d050e8aa78ac1ddb03f712ac65c43c
+Section: utils
+Priority: optional
+Homepage: https://nextcloud.com/desktop/
+Description: Nextcloud desktop synchronization client
+
+Package: nextcloud-desktop
+Version: 35.0.5
+Architecture: amd64
+Maintainer: Tommy Miland <tmiland@tmiland.com>
+Installed-Size: 197956
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6, libcom-err2, libfontconfig1, libfreetype6, libx11-6, libx11-xcb1, libxcb1, libgl1, libegl1, libopengl0
+Conflicts: nextcloud-desktop-common
+Replaces: nextcloud-desktop-common
+Filename: ./nextcloud-desktop_35.0.5_amd64.deb
+Size: 2470
+MD5sum: 52469a8de2c4ac5a0d38b7168aaca10b
+SHA1: 532e9d40999259aafade5e2f28adc7483559770c
+SHA256: 12b3ea1071550b58c00cb2348174004f066d0dfaf905a837d600ea90fd26bd05
 Section: utils
 Priority: optional
 Homepage: https://nextcloud.com/desktop/
@@ -1614,6 +1614,26 @@ SHA256: ceabe82a516dc8049d296e3db4c1e067090e2fafda900608afa8a9f8ec45106b
 Section: default
 Priority: optional
 Homepage: https://spotube.cc
+Description:
+  Packaged desktop application
+License: unknown
+Vendor: Team Spotube <team.spotube@proton.me>
+
+Package: spotube
+Version: 6.1.0
+Architecture: amd64
+Maintainer: Team Spotube <team.spotube@proton.me>
+Installed-Size: 185483
+Depends: libvlc5, vlc-plugin-base, libwebkit2gtk-4.1-0, libgtk-3-0 | libgtk-3-0t64, libglib2.0-0 | libglib2.0-0t64, libdbus-1-3, libasound2 | libasound2t64, libgl1, libfontconfig1, libfreetype6, libx11-6, libxext6, libxi6, libxrender1, libxtst6
+Recommends: libappindicator3-1
+Filename: ./spotube_6.1.0_amd64.deb
+Size: 2876
+MD5sum: 556f1c630b4a12fcd072a3ca67752f66
+SHA1: 3152d0715d85ca2a97b55b19ab3c3e050cfd0011
+SHA256: 4c68a3d5c57ab7552016447213d5d3da64be886d262d0409e38db2aa378d6551
+Section: default
+Priority: optional
+Homepage: https://spotube.org
 Description:
   Packaged desktop application
 License: unknown
