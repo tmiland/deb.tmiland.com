@@ -278,25 +278,6 @@ License: unknown
 Vendor: Anoop M D <anoop.md1421@gmail.com>
 
 Package: discord
-Version: 1.0.169
-Architecture: amd64
-Maintainer: Discord Maintainer Team <noreply@discord.com>
-Installed-Size: 9580
-Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
-Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
-Filename: ./discord_1.0.169_amd64.deb
-Size: 4450706
-MD5sum: 77ea3c3061a23b9ce37f8d0211b50d25
-SHA1: 2756cd386ad7b4b5d91116dc0edd351f86c9b3f5
-SHA256: 64d39ef66390149c09ec7d20759a2e4aa0b93efc071d073e3e72155eb86639df
-Section: net
-Priority: optional
-Homepage: https://discord.com
-Description: Chat for Communities and Friends
- Discord is the easiest way to communicate over voice, video, and text. Chat,
- hang out, and stay close with your friends and communities.
-
-Package: discord
 Version: 1.0.170
 Architecture: amd64
 Maintainer: Discord Maintainer Team <noreply@discord.com>
@@ -327,6 +308,25 @@ Size: 4621994
 MD5sum: 6ac14c6145039f5c3bc16e3a8453e585
 SHA1: e78dc2159a0606fb9ad91680e85e56ce30a7a15b
 SHA256: d9a091f1b3afbdf18ee341b52b75fbb62db21f1e18a6a87ad68da54fd6ec4a10
+Section: net
+Priority: optional
+Homepage: https://discord.com
+Description: Chat for Communities and Friends
+ Discord is the easiest way to communicate over voice, video, and text. Chat,
+ hang out, and stay close with your friends and communities.
+
+Package: discord
+Version: 1.0.172
+Architecture: amd64
+Maintainer: Discord Maintainer Team <noreply@discord.com>
+Installed-Size: 9840
+Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
+Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
+Filename: ./discord_1.0.172_amd64.deb
+Size: 4594658
+MD5sum: 38134583efe1c8dfdc1d646ae4ac4b8e
+SHA1: ee2c00bf473935eb40b66f98b5982211b5c462f7
+SHA256: a46c23b7a1710bdbdc0afb4f9529835459e3daaf24cdc77a695502c0e45511eb
 Section: net
 Priority: optional
 Homepage: https://discord.com
@@ -387,26 +387,6 @@ Description: Debian package archiving tool
  upgrade it.
 
 Package: draw.io
-Version: 32.6.1
-Architecture: amd64
-Maintainer: draw.io <desktop@draw.io>
-Installed-Size: 351834
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./drawio_32.6.1_amd64.deb
-Size: 2198
-MD5sum: aefcc5778a1c6bb8b3fa1df181358f11
-SHA1: d2d7958fb75e63e5099cda79254539aea48a395b
-SHA256: 0172b2cd593669aa01ab4968ff4566fcf7e190bf5796a4d7014e1a281dec4412
-Section: default
-Priority: optional
-Homepage: https://github.com/jgraph/drawio
-Description:
-  draw.io desktop
-License: GPL-3.0-only
-Vendor: draw.io <desktop@draw.io>
-
-Package: draw.io
 Version: 32.6.10
 Architecture: amd64
 Maintainer: draw.io <desktop@draw.io>
@@ -438,6 +418,26 @@ Size: 2482
 MD5sum: e24c27c0570fc293bda7be4699a2b54c
 SHA1: 43589783ed850f8a40a19fc8adddff436932c4fa
 SHA256: b2ad3912cd5a94fa8f5ae1e45cb55d87fb67acd21fce465a1283eb21840112f2
+Section: default
+Priority: optional
+Homepage: https://github.com/jgraph/drawio
+Description:
+  draw.io desktop
+License: GPL-3.0-only
+Vendor: draw.io <desktop@draw.io>
+
+Package: draw.io
+Version: 32.8.0
+Architecture: amd64
+Maintainer: draw.io <desktop@draw.io>
+Installed-Size: 373236
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./drawio_32.8.0_amd64.deb
+Size: 2800
+MD5sum: 6bff0beb42089e03ad507731d60857fc
+SHA1: be4dd323b6ee84fd182c18af2d9c9183d92e529c
+SHA256: f74c703d2efb5ba1e85f654f33ddc175d4fdfd4db30f2d04f8d36e8b82538271
 Section: default
 Priority: optional
 Homepage: https://github.com/jgraph/drawio
@@ -539,25 +539,6 @@ Homepage: https://github.com/junegunn/fzf
 Description: Command-line fuzzy finder
 
 Package: github-desktop
-Version: 3.6.11.0
-Architecture: amd64
-Maintainer: Pol Rivero <admin@desktop-plus.org>
-Installed-Size: 614316
-Depends: libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin, libcurl3 | libcurl4, libsecret-1-0, gnome-keyring
-Recommends: pulseaudio | libasound2
-Suggests: gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release
-Filename: ./github-desktop_3.6.11.0_amd64.deb
-Size: 2758
-MD5sum: 822dd043ad15d787ac92feff76a0f87b
-SHA1: 54b9a4ea26e5370952f20b403357bd25d1af980a
-SHA256: 5f178ca5f929ac364b47967e0e753b4f25486ed57074e305f4c45de412400021
-Section: GNOME;GTK;Development
-Priority: extra
-Homepage: https://desktop-plus.org
-Description: GitHub Desktop fork with advanced functionality and improvements.
- GitHub Desktop fork with advanced functionality and improvements.
-
-Package: github-desktop
 Version: 3.6.12.0
 Architecture: amd64
 Maintainer: Pol Rivero <admin@desktop-plus.org>
@@ -589,6 +570,25 @@ Size: 2756
 MD5sum: 63d9bd7c8a2f7daa097341b94b97f1ee
 SHA1: 7d2c330e26de042d223a29420dc11311442ff69c
 SHA256: 0af6a305ad4301f6dff5f85d0a4b6b5de0ae3080cf453a32d7d7a3962f3fd8a2
+Section: GNOME;GTK;Development
+Priority: extra
+Homepage: https://desktop-plus.org
+Description: GitHub Desktop fork with advanced functionality and improvements.
+ GitHub Desktop fork with advanced functionality and improvements.
+
+Package: github-desktop
+Version: 3.7.2.0
+Architecture: amd64
+Maintainer: Pol Rivero <admin@desktop-plus.org>
+Installed-Size: 642418
+Depends: libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin, libcurl3 | libcurl4, libsecret-1-0, gnome-keyring
+Recommends: pulseaudio | libasound2
+Suggests: gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release
+Filename: ./github-desktop_3.7.2.0_amd64.deb
+Size: 3092
+MD5sum: ad3851df1628aff001f49a4262effd32
+SHA1: 6be77b2758f9d742817ac28c5f353738e14c7edf
+SHA256: 09c46f304a307df4db38b9ea131b3b302e2904d943065ae39556571903f41646
 Section: GNOME;GTK;Development
 Priority: extra
 Homepage: https://desktop-plus.org
@@ -1553,7 +1553,7 @@ Architecture: all
 Maintainer: Johannes Pohl <snapweb@badaix.de>
 Installed-Size: 1209
 Depends: debconf (>= 0.5) | debconf-2.0
-Filename: ./snapweb_0.9.3_all.deb
+Filename: ./snapweb_0.9.3-1_all.deb
 Size: 488024
 MD5sum: 36c288229346c71973aeda6ce82b4aed
 SHA1: 95cd2e5ea77274eb9fca8ed4c3d73c882c6120c5
@@ -1570,7 +1570,7 @@ Architecture: all
 Maintainer: Johannes Pohl <snapweb@badaix.de>
 Installed-Size: 1209
 Depends: debconf (>= 0.5) | debconf-2.0
-Filename: ./snapweb_0.9.3-1_all.deb
+Filename: ./snapweb_0.9.3_all.deb
 Size: 488024
 MD5sum: 36c288229346c71973aeda6ce82b4aed
 SHA1: 95cd2e5ea77274eb9fca8ed4c3d73c882c6120c5
@@ -1835,7 +1835,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_amd64-3.6.2.deb
+Filename: ./teamspeak3-client_3.6.2_amd64.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
@@ -1859,7 +1859,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_3.6.2_amd64.deb
+Filename: ./teamspeak3-client_amd64-3.6.2.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
