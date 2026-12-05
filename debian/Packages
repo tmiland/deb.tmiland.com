@@ -669,20 +669,6 @@ Description: Goose App
  Goose App
 
 Package: hugo
-Version: 0.170.0
-Architecture: amd64
-Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
-Installed-Size: 59708
-Filename: ./hugo_0.170.0_amd64.deb
-Size: 22190440
-MD5sum: f9bbd227d250e07aa351295c15f59647
-SHA1: 4d8056f138814d75945c9cbb7d14f2dc1a093073
-SHA256: f9708cd2eee28504a0c5b488ddb8e8b49008bd7e99862bccfa76bbe50809d3ee
-Priority: optional
-Homepage: https://github.com/gohugoio/hugo
-Description: A fast and flexible Static Site Generator written in Go.
-
-Package: hugo
 Version: 0.170.1
 Architecture: amd64
 Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
@@ -706,6 +692,20 @@ Size: 22255806
 MD5sum: de401bf7d80784f49768154a7535a7af
 SHA1: 211513a7032f61ad78a473ed54a9197799f88422
 SHA256: 6b1413e87fb2fbb482f172546f7adf869ee5701a736249b01d5d95da4243453a
+Priority: optional
+Homepage: https://github.com/gohugoio/hugo
+Description: A fast and flexible Static Site Generator written in Go.
+
+Package: hugo
+Version: 0.171.1
+Architecture: amd64
+Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
+Installed-Size: 59932
+Filename: ./hugo_0.171.1_amd64.deb
+Size: 22241828
+MD5sum: 465dea86a6c126cf98b5c869275d46ff
+SHA1: 84a050232e5ee4a21ce41052e3a36638c10ca3a9
+SHA256: 29af89084f863e7cd4c1476a222bf733e74bdb53a31c7de7401be0fcfd1023c9
 Priority: optional
 Homepage: https://github.com/gohugoio/hugo
 Description: A fast and flexible Static Site Generator written in Go.
