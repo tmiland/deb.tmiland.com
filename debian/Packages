@@ -1249,30 +1249,6 @@ Description: general markup converter
   external programs such as pdflatex or wkhtmltopdf).
 
 Package: pixelflasher
-Version: 10.5.1.0
-Architecture: amd64
-Maintainer: Tommy Miland <tmiland@tmiland.com>
-Installed-Size: 164832
-Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
- libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
- libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
- libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
- libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
- libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
- libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
- libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
-Recommends: android-sdk-platform-tools
-Filename: ./pixelflasher_10.5.1.0_amd64.deb
-Size: 2332
-MD5sum: 0af8e0b7450645f46c61b4a82e8a1db0
-SHA1: f538dc95d42bf7715571ede5e002d4420d50d012
-SHA256: 89cb2734bfc11aaf3a45e314b5762be80113e6b379211cfbae75f834cfd4ec37
-Section: utils
-Priority: optional
-Homepage: https://github.com/badabing2005/PixelFlasher
-Description: Android firmware flashing GUI for Pixel devices
-
-Package: pixelflasher
 Version: 10.5.1.1
 Architecture: amd64
 Maintainer: Tommy Miland <tmiland@tmiland.com>
@@ -1315,6 +1291,30 @@ Size: 2328
 MD5sum: bb4936580aba4880e99c6e31cc8e6458
 SHA1: c3053abd7cf316e4c2a99b95b67b4604db390b43
 SHA256: 9b3a59a18a85ebfdb4bcf2c1bb1c7e7fed2fe21f92b3087b80020a01d6d90049
+Section: utils
+Priority: optional
+Homepage: https://github.com/badabing2005/PixelFlasher
+Description: Android firmware flashing GUI for Pixel devices
+
+Package: pixelflasher
+Version: 12.0.0.0
+Architecture: amd64
+Maintainer: Tommy Miland <tmiland@tmiland.com>
+Installed-Size: 165380
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
+ libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
+ libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
+ libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
+ libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
+ libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
+ libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
+ libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
+Recommends: android-sdk-platform-tools
+Filename: ./pixelflasher_12.0.0.0_amd64.deb
+Size: 2676
+MD5sum: 2b4b83e72623efb56a142a91ceed1583
+SHA1: a9a1ea0af47a333728f045878a3926312d59bdbd
+SHA256: 223f22d42643c9c1ebf55d104fbcdc5ed969eca55e1950c1ba07521d5f72483e
 Section: utils
 Priority: optional
 Homepage: https://github.com/badabing2005/PixelFlasher
