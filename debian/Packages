@@ -1,18 +1,4 @@
 Package: AppFlowy
-Version: 0.14.11
-Architecture: amd64
-Essential: no
-Maintainer: AppFlowy
-Depends: libatk1.0-0 (>= 2.7.91), libc6 (>= 2.35), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdbus-1-3 (>= 1.9.14), libdrm2 (>= 2.4.101), libegl1, libepoxy0 (>= 1.4.3), libffi8 (>= 3.4), libfontconfig1 (>= 2.13.0), libfreetype6 (>= 2.3.5), libfribidi0 (>= 1.0.0), libgbm1 (>= 8.1~0), libgcc-s1 (>= 4.3), libgcrypt20 (>= 1.9.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgl1, libgles2, libglib2.0-0 (>= 2.39.90), libgpg-error0 (>= 1.14), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.6.0), libgtk-3-0 (>= 3.21.5), libharfbuzz0b (>= 1.2.6), libkeybinder-3.0-0 (>= 0.3.0), liblz4-1 (>= 0.0~r130), liblzma5 (>= 5.2.2), libnotify4, libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.14.0), libpng16-16 (>= 1.6.2-1), librsvg2-2 (>= 2.14.4), libstdc++6 (>= 12), libsystemd0, libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.0.2), libwayland-egl1 (>= 1.15.0), libx11-6 (>= 2:1.6.0), libxcb-shm0, libxcb1, libxcursor1 (>> 1.1.2), libxext6, libxfixes3 (>= 1:5.0), libxi6 (>= 2:1.5.99.2), libxinerama1 (>= 2:1.1.4), libxkbcommon0 (>= 0.5.0), libxrandr2 (>= 2:1.2.99.3), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.2.3.3)
-Filename: ./appflowy_0.14.11_amd64.deb
-Size: 2138
-MD5sum: 40e9d37ad00becacf3cef667429278a4
-SHA1: 8262d08e8f664a6f63624924ae942ac02ba3c537
-SHA256: 7b1bb4eef29427ca059fb7ea3264832d0c74b04657c96edc269d8a0a006a4a52
-Priority: optional
-Description: An Open Source Alternative to Notion
-
-Package: AppFlowy
 Version: 0.15.0
 Architecture: amd64
 Essential: no
@@ -40,6 +26,20 @@ SHA256: 13c4dc998a18233bb13984195adb2a5ae076401402019cb2edf31234befac9bd
 Priority: optional
 Description: An Open Source Alternative to Notion
 
+Package: AppFlowy
+Version: 0.15.2
+Architecture: amd64
+Essential: no
+Maintainer: AppFlowy
+Depends: libatk1.0-0 (>= 2.7.91), libc6 (>= 2.35), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdbus-1-3 (>= 1.9.14), libdrm2 (>= 2.4.101), libegl1, libepoxy0 (>= 1.4.3), libffi8 (>= 3.4), libfontconfig1 (>= 2.13.0), libfreetype6 (>= 2.3.5), libfribidi0 (>= 1.0.0), libgbm1 (>= 8.1~0), libgcc-s1 (>= 4.3), libgcrypt20 (>= 1.9.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libgl1, libgles2, libglib2.0-0 (>= 2.39.90), libgpg-error0 (>= 1.14), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.6.0), libgtk-3-0 (>= 3.21.5), libharfbuzz0b (>= 1.2.6), libkeybinder-3.0-0 (>= 0.3.0), liblz4-1 (>= 0.0~r130), liblzma5 (>= 5.2.2), libnotify4, libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.14.0), libpng16-16 (>= 1.6.2-1), librsvg2-2 (>= 2.14.4), libstdc++6 (>= 12), libsystemd0, libvulkan1 (>= 1.2.131.2), libwayland-client0 (>= 1.20.0), libwayland-cursor0 (>= 1.0.2), libwayland-egl1 (>= 1.15.0), libx11-6 (>= 2:1.6.0), libxcb-shm0, libxcb1, libxcursor1 (>> 1.1.2), libxext6, libxfixes3 (>= 1:5.0), libxi6 (>= 2:1.5.99.2), libxinerama1 (>= 2:1.1.4), libxkbcommon0 (>= 0.5.0), libxrandr2 (>= 2:1.2.99.3), libzstd1 (>= 1.4.0), zlib1g (>= 1:1.2.3.3)
+Filename: ./appflowy_0.15.2_amd64.deb
+Size: 2770
+MD5sum: 5800d584e04008879d2fdd6d21c3666f
+SHA1: ccd8ce8121fe9c5921814ec9421d96c3d93f4e41
+SHA256: e61a116e29e002b5d0db4c8de732e4d62a4705f5fa044133bb4931e3bd4afb01
+Priority: optional
+Description: An Open Source Alternative to Notion
+
 Package: ImHex
 Version: 1.38.1
 Architecture: amd64
@@ -58,18 +58,18 @@ Description: ImHex Hex Editor
 License: GNU GPL-2
 
 Package: balena-etcher
-Version: 2.1.7
+Version: 2.1.12
 Architecture: amd64
 Maintainer: Balena Ltd. <hello@balena.io>
-Installed-Size: 419899
+Installed-Size: 532452
 Depends: libgtk-3-0, libnotify4, libnss3, libxtst6, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin, libasound2, libatk1.0-0, libc6, libcairo2, libcups2, libdbus-1-3, libexpat1, libfontconfig1, libfreetype6, libgcc1, libgdk-pixbuf2.0-0 | libgdk-pixbuf-2.0-0, libglib2.0-0, liblzma5, libnspr4, libpango1.0-0 | libpango-1.0-0, libstdc++6, libx11-6, libxcomposite1, libxcursor1, libxdamage1, libxext6, libxfixes3, libxi6, libxrandr2, libxrender1, libxss1, polkit-1-auth-agent | policykit-1-gnome | polkit-kde-1
 Recommends: pulseaudio | libasound2
 Suggests: gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release
-Filename: ./balena-etcher_2.1.7_amd64.deb
-Size: 2132
-MD5sum: 6f3f0d7e8c9d969bf1700d65f559a69d
-SHA1: c3d234453151a2f3f45e889d6f70e7230aa4bdb8
-SHA256: 65bbbd58b551b85e42f09e769801181e5346b9414fd92928b36eb3bb10f0d877
+Filename: ./balena-etcher_2.1.12_amd64.deb
+Size: 2764
+MD5sum: 0c3ed27d7225e69b8794ba791908f44f
+SHA1: b5dc13a94c6ff8994f13143b3ccef96d9f379094
+SHA256: 3d51444d601cb06827afe78780a69dc34c63ee259c4705a60c644ff50bff7ea7
 Section: utils
 Priority: optional
 Homepage: https://github.com/balena-io/etcher
@@ -1249,30 +1249,6 @@ Description: general markup converter
   external programs such as pdflatex or wkhtmltopdf).
 
 Package: pixelflasher
-Version: 10.5.1.1
-Architecture: amd64
-Maintainer: Tommy Miland <tmiland@tmiland.com>
-Installed-Size: 164828
-Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
- libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
- libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
- libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
- libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
- libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
- libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
- libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
-Recommends: android-sdk-platform-tools
-Filename: ./pixelflasher_10.5.1.1_amd64.deb
-Size: 2332
-MD5sum: d9296488bf1a713ecbb14633379340b5
-SHA1: 0001c6496ca0fedc6bbb48eb85d6a0567b8f3486
-SHA256: 3df2bbe553917d9fb737aa72fdcb0d5b2bfac961f162a797679b54a4b1402c49
-Section: utils
-Priority: optional
-Homepage: https://github.com/badabing2005/PixelFlasher
-Description: Android firmware flashing GUI for Pixel devices
-
-Package: pixelflasher
 Version: 11.0.0.0
 Architecture: amd64
 Maintainer: Tommy Miland <tmiland@tmiland.com>
@@ -1315,6 +1291,30 @@ Size: 2676
 MD5sum: 2b4b83e72623efb56a142a91ceed1583
 SHA1: a9a1ea0af47a333728f045878a3926312d59bdbd
 SHA256: 223f22d42643c9c1ebf55d104fbcdc5ed969eca55e1950c1ba07521d5f72483e
+Section: utils
+Priority: optional
+Homepage: https://github.com/badabing2005/PixelFlasher
+Description: Android firmware flashing GUI for Pixel devices
+
+Package: pixelflasher
+Version: 12.0.1.0
+Architecture: amd64
+Maintainer: Tommy Miland <tmiland@tmiland.com>
+Installed-Size: 165388
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
+ libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
+ libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
+ libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
+ libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
+ libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
+ libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
+ libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
+Recommends: android-sdk-platform-tools
+Filename: ./pixelflasher_12.0.1.0_amd64.deb
+Size: 2672
+MD5sum: 5e2e8dabdbd5d22fcf8c5f4514c17689
+SHA1: 1bdd1d37882807351b1dbd262607a5f767ea714f
+SHA256: bb730c23f42a2c2a98ebb3eb110f37284c34e9a74a3499c8312c025aa109f065
 Section: utils
 Priority: optional
 Homepage: https://github.com/badabing2005/PixelFlasher
@@ -1837,7 +1837,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_amd64-3.6.2.deb
+Filename: ./teamspeak3-client_3.6.2_amd64.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
@@ -1861,7 +1861,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_3.6.2_amd64.deb
+Filename: ./teamspeak3-client_amd64-3.6.2.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
