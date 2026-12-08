@@ -1068,25 +1068,6 @@ Homepage: https://nextcloud.com/desktop/
 Description: Nextcloud desktop synchronization client
 
 Package: opencode
-Version: 2.4.3
-Architecture: amd64
-Maintainer: OpenCode <hello@opencode.ai>
-Installed-Size: 807405
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./opencode_2.4.3_amd64.deb
-Size: 2496
-MD5sum: 381b74cc2f7b3c4b81b24ac9aaccfa7c
-SHA1: 9fe5773ca64f4a5e5031b57c113d0ff0fec52c81
-SHA256: 4d787b1d38e0f3d3d6f5e4beb23108c56e1b8b8e2387fbc3905f479f31b5ad7f
-Section: default
-Priority: optional
-Homepage: https://opencode.ai
-Description: The open source coding agent.
-License: MIT
-Vendor: OpenCode <hello@opencode.ai>
-
-Package: opencode
 Version: 2.4.4
 Architecture: amd64
 Maintainer: OpenCode <hello@opencode.ai>
@@ -1117,6 +1098,25 @@ Size: 2818
 MD5sum: d98c19afefd8b9fd69e03306f6deada1
 SHA1: c69ba376845569f61fa2fdbfc112249bc0f2c054
 SHA256: 1199e435463ba672674391cc1823d20e2c9d2ac790112ad7ab5bc8e5ccd7e38e
+Section: default
+Priority: optional
+Homepage: https://opencode.ai
+Description: The open source coding agent.
+License: MIT
+Vendor: OpenCode <hello@opencode.ai>
+
+Package: opencode
+Version: 2.4.6
+Architecture: amd64
+Maintainer: OpenCode <hello@opencode.ai>
+Installed-Size: 806310
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./opencode_2.4.6_amd64.deb
+Size: 2824
+MD5sum: b918ae44ebc93da56bca9a0fd6d4dce6
+SHA1: 6254bf05bb4f391134577b998661d38603a2c9c9
+SHA256: 6aa2f5a5a67b48a59353af0c80fde030739a6666aba4ae7b93066cdc7e54daf1
 Section: default
 Priority: optional
 Homepage: https://opencode.ai
@@ -1473,26 +1473,6 @@ Description: Debloat and tune Android TV devices via ADB.
  Shield Optimizer is a cross-platform tool for debloating and tuning Nvidia Shield TV, Onn 4K Pro, Chromecast with Google TV, and other Android TV devices. v2 is a Rust/Tauri rewrite of the original PowerShell script.
 
 Package: siyuan
-Version: 3.8.10
-Architecture: amd64
-Maintainer: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
-Installed-Size: 769041
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./siyuan_3.8.10_amd64.deb
-Size: 2530
-MD5sum: 48432a2269aeb5731481a3c33c16ef3b
-SHA1: 501ecad2058bd8251875eaad92cf3d318b152d27
-SHA256: 75a8c5721ed24f8ef9297a2e87e86a3c06387a2bf04d57ebb7c021d97331dbd3
-Section: default
-Priority: optional
-Homepage: https://b3log.org/siyuan
-Description:
-  From thought to insight, with agents
-License: unknown
-Vendor: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
-
-Package: siyuan
 Version: 3.8.11
 Architecture: amd64
 Maintainer: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
@@ -1524,6 +1504,26 @@ Size: 2534
 MD5sum: 49c1cbab229116eaa6eb231a7a3fa8fb
 SHA1: 06fc1741baa81ae399d1982b77a2e384dab6db81
 SHA256: 430fc2f09ba134608f24c47fc3d919c0cddb1aa24703f967f5b0158fc744c5d8
+Section: default
+Priority: optional
+Homepage: https://b3log.org/siyuan
+Description:
+  From thought to insight, with agents
+License: unknown
+Vendor: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
+
+Package: siyuan
+Version: 3.9.0~beta.15
+Architecture: amd64
+Maintainer: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
+Installed-Size: 796543
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./siyuan_3.9.0_amd64.deb
+Size: 2852
+MD5sum: 2685110dd15e6dfa5f35e111c8418472
+SHA1: e2c49c1e62763ae1de76af75fda7627d79c12c3f
+SHA256: b6af40c7b3fdc40a8582b3c13ce5985428125b919c89647e88f2cd498c3cf18e
 Section: default
 Priority: optional
 Homepage: https://b3log.org/siyuan
@@ -1839,7 +1839,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_amd64-3.6.2.deb
+Filename: ./teamspeak3-client_3.6.2_amd64.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
@@ -1863,7 +1863,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_3.6.2_amd64.deb
+Filename: ./teamspeak3-client_amd64-3.6.2.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
