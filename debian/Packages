@@ -612,25 +612,6 @@ Homepage: https://github.com/tmiland/GNU-IceCat
 Description: GNU IceCat is the GNU version of the Firefox browser, built from source
 
 Package: goose
-Version: 1.60.2
-Architecture: amd64
-Maintainer: AAIF (Agentic AI Foundation)
-Installed-Size: 499137
-Depends: libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin
-Recommends: pulseaudio | libasound2
-Suggests: gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release
-Filename: ./goose_1.60.2_amd64.deb
-Size: 2056
-MD5sum: d580a8bbde0fcc7d5300a1f069468930
-SHA1: 7f73d7fc56f77ccfaa8e6986a4e6ada6e53a3dc5
-SHA256: 9dab78ab75fd4dc51a91391e1ae1088c5fc14b077dfbfb854f0bf2277c844bec
-Section: utils
-Priority: optional
-Homepage: https://goose-docs.ai/
-Description: Goose App
- Goose App
-
-Package: goose
 Version: 1.61.0
 Architecture: amd64
 Maintainer: AAIF (Agentic AI Foundation)
@@ -668,19 +649,24 @@ Homepage: https://goose-docs.ai/
 Description: Goose App
  Goose App
 
-Package: hugo
-Version: 0.170.1
+Package: goose
+Version: 1.62.0
 Architecture: amd64
-Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
-Installed-Size: 59712
-Filename: ./hugo_0.170.1_amd64.deb
-Size: 22188678
-MD5sum: 0ce699373fb1247230688524b011ca27
-SHA1: 1b5a175285dea7b326f8a876f09e02211951a717
-SHA256: df49c8227fd5e97580d1b017850e03895f730e07cb65f9f7599d4e14331d33b4
+Maintainer: AAIF (Agentic AI Foundation)
+Installed-Size: 500590
+Depends: libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, libsecret-1-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs
+Recommends: libasound2t64 | libasound2 | pulseaudio
+Suggests: gnome-keyring, lsb-release
+Filename: ./goose_1.62.0_amd64.deb
+Size: 2398
+MD5sum: 61afff6c863df7cacef9cac51c51fbbd
+SHA1: a408964535a94f377628fb606d692efc64abdec2
+SHA256: 81063bb5d433c93e3d1052df8c9725db4f1c290a39f7c42bab9fcbcd99518f43
+Section: utils
 Priority: optional
-Homepage: https://github.com/gohugoio/hugo
-Description: A fast and flexible Static Site Generator written in Go.
+Homepage: https://goose-docs.ai/
+Description: Goose App
+ Goose App
 
 Package: hugo
 Version: 0.171.0
@@ -706,6 +692,20 @@ Size: 22241828
 MD5sum: 465dea86a6c126cf98b5c869275d46ff
 SHA1: 84a050232e5ee4a21ce41052e3a36638c10ca3a9
 SHA256: 29af89084f863e7cd4c1476a222bf733e74bdb53a31c7de7401be0fcfd1023c9
+Priority: optional
+Homepage: https://github.com/gohugoio/hugo
+Description: A fast and flexible Static Site Generator written in Go.
+
+Package: hugo
+Version: 0.171.2
+Architecture: amd64
+Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
+Installed-Size: 59940
+Filename: ./hugo_0.171.2_amd64.deb
+Size: 22298362
+MD5sum: 2413b339db3c824b8c371e8f437abc86
+SHA1: bcb40a12b0f2989609229374078f086870c8ce14
+SHA256: 26c2469c0e923b784d7c79a13c7e25ccaabf3c719a8ad8cfd5ea4926209dcaf0
 Priority: optional
 Homepage: https://github.com/gohugoio/hugo
 Description: A fast and flexible Static Site Generator written in Go.
@@ -906,22 +906,6 @@ Description: Logitech device configurator for Linux
  Supports KDE Plasma 6 and GNOME 42+ Wayland.
 
 Package: mango-disk
-Version: 2.1.0
-Architecture: amd64
-Maintainer: harry0703
-Installed-Size: 55631
-Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: ./mango-disk_2.1.0_amd64.deb
-Size: 18031688
-MD5sum: 9a383481584e959da88ee12b30c99f9f
-SHA1: 37f979bbb7fa26cb2598a5c21aa0d114b8867ad3
-SHA256: 4fb093390fd1f7f1fbb3205ef3d6cbf4915ae837030a94269043783cd1ed7207
-Priority: optional
-Homepage: https://mangodisk.app
-Description: MangoDisk cross-platform disk space manager
- (none)
-
-Package: mango-disk
 Version: 2.1.1
 Architecture: amd64
 Maintainer: harry0703
@@ -948,6 +932,22 @@ Size: 18481102
 MD5sum: 808249d90540ecde4a0eef08e91f85e6
 SHA1: 648d3cba1caed2c2f44a846860bceae878a15475
 SHA256: 82b55eba70f6ad9019545ae638311b4034478132d2167d782f8bfbc1f24facf6
+Priority: optional
+Homepage: https://mangodisk.app
+Description: MangoDisk cross-platform disk space manager
+ (none)
+
+Package: mango-disk
+Version: 3.0.0
+Architecture: amd64
+Maintainer: harry0703
+Installed-Size: 59118
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: ./mango-disk_3.0.0_amd64.deb
+Size: 19266478
+MD5sum: 4abb8068b76830ae87aa44ee4bf7eb2c
+SHA1: f32728c70127241eb80c704923d8776651fef9a8
+SHA256: fc72203246352b6ebf53921484f891f5fbcd3543d858d4243548966da7e674a0
 Priority: optional
 Homepage: https://mangodisk.app
 Description: MangoDisk cross-platform disk space manager
@@ -1584,24 +1584,6 @@ Description: Web client for Snapcast
  Web client for Snapcast with control and playback capabilities.
 
 Package: spotube
-Version: 5.1.2+45
-Architecture: amd64
-Essential: no
-Maintainer: Kingkor Roy Tirtho <krtirtho@gmail.com>
-Installed-Size: 24400
-Depends: mpv, libappindicator3-1 | libayatana-appindicator3-1, gir1.2-appindicator3-0.1 | gir1.2-ayatanaappindicator3-0.1, libsecret-1-0, libnotify-bin, libjsoncpp1 | libjsoncpp25 | libjsoncpp26, libmpv1 | libmpv2, xdg-user-dirs, avahi-daemon, avahi-discover, avahi-utils, libnss-mdns, mdns-scan, libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-0, libsoup-3.0-0 | libsoup-2.4-0
-Suggests: yt-dlp
-Filename: ./spotube_5.1.2_amd64.deb
-Size: 1932
-MD5sum: 85322fff825e1631f4393258184bdb0a
-SHA1: 7df518ae500fc6285cae6991358a12dd84bc5c00
-SHA256: 4915cc0aae05c01729718e3eebce00c8fd0345fa12d3196d448dbd1a0e6ded56
-Section: x11
-Priority: optional
-Homepage: https://spotube.krtirtho.dev
-Description: Open source extensible music streaming platform and app, based on BYOMM (Bring your own music metadata) concept
-
-Package: spotube
 Version: 6.0.0
 Architecture: amd64
 Maintainer: Team Spotube <team.spotube@proton.me>
@@ -1633,6 +1615,26 @@ Size: 2876
 MD5sum: 556f1c630b4a12fcd072a3ca67752f66
 SHA1: 3152d0715d85ca2a97b55b19ab3c3e050cfd0011
 SHA256: 4c68a3d5c57ab7552016447213d5d3da64be886d262d0409e38db2aa378d6551
+Section: default
+Priority: optional
+Homepage: https://spotube.org
+Description:
+  Packaged desktop application
+License: unknown
+Vendor: Team Spotube <team.spotube@proton.me>
+
+Package: spotube
+Version: 6.2.0
+Architecture: amd64
+Maintainer: Team Spotube <team.spotube@proton.me>
+Installed-Size: 175666
+Depends: libvlc5, vlc-plugin-base, libwebkit2gtk-4.1-0, libgtk-3-0 | libgtk-3-0t64, libglib2.0-0 | libglib2.0-0t64, libdbus-1-3, libasound2 | libasound2t64, libgl1, libfontconfig1, libfreetype6, libx11-6, libxext6, libxi6, libxrender1, libxtst6
+Recommends: libappindicator3-1
+Filename: ./spotube_6.2.0_amd64.deb
+Size: 2876
+MD5sum: b3683214dd265027ed8440191d9b154e
+SHA1: d583606f7f08c86f4ee3aeb3790b15e5adcbe5f9
+SHA256: 5d1322bed0de7bb4329b80b4cb7e3c99d4c9346c64ee8597ed1f633bb877fc0a
 Section: default
 Priority: optional
 Homepage: https://spotube.org
@@ -1837,7 +1839,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_3.6.2_amd64.deb
+Filename: ./teamspeak3-client_amd64-3.6.2.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
@@ -1861,7 +1863,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_amd64-3.6.2.deb
+Filename: ./teamspeak3-client_3.6.2_amd64.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
