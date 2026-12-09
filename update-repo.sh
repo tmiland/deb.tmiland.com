@@ -112,6 +112,9 @@ repack_stub() { # repack_stub <deb> <repo> <app-name> <asset-regex> [apt-name] [
   mkdir -p "$tmp/DEBIAN"
   # Extract control files only — no payload, no big temp usage
   dpkg-deb -e "$deb" "$tmp/DEBIAN"
+  # A payload-less stub owns no files: drop any upstream conffiles member
+  # (dpkg-deb -b refuses conffiles that are not in the package payload).
+  rm -f "$tmp/DEBIAN/conffiles"
   if [ -n "$apt_name" ]; then # optional apt package name override
     sed -i "s|^Package: .*|Package: $apt_name|" "$tmp/DEBIAN/control"
   fi
