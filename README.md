@@ -81,6 +81,7 @@ The software below can be installed, updated and removed using this repository:
 | [<img src="./img/github.png" align="top" width="20" />](https://github.com/Stirling-Tools/Stirling-PDF) | `stirling-pdf` | <i>Stirling-PDF Desktop Application</i> |
 | [<img src="./img/github.png" align="top" width="20" />](https://github.com/Eugeny/tabby) | `tabby-terminal` | <i>A terminal for a modern age</i> |
 | [<img src="./img/github.png" align="top" width="20" />](https://github.com/tmiland/TeamSpeak3-Client) | `teamspeak3-client` | <i>VoIP chat for online gaming</i> |
+| [<img src="./img/direct.png" align="top" width="20" />](https://www.teamviewer.com) | `teamviewer` | <i>Remote control solution</i> |
 
 **Legend**
 
