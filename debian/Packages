@@ -278,25 +278,6 @@ License: unknown
 Vendor: Anoop M D <anoop.md1421@gmail.com>
 
 Package: discord
-Version: 1.0.170
-Architecture: amd64
-Maintainer: Discord Maintainer Team <noreply@discord.com>
-Installed-Size: 9516
-Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
-Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
-Filename: ./discord_1.0.170_amd64.deb
-Size: 4422144
-MD5sum: b16b2703a82ec142bfd0c85a8ad41d85
-SHA1: cc67e642213d56830723fc14cc245fafdcb3a9cc
-SHA256: b57679faa9e3cac1daa7eeea55e9c26b697ce769b5123f88a662ce58184b4807
-Section: net
-Priority: optional
-Homepage: https://discord.com
-Description: Chat for Communities and Friends
- Discord is the easiest way to communicate over voice, video, and text. Chat,
- hang out, and stay close with your friends and communities.
-
-Package: discord
 Version: 1.0.171
 Architecture: amd64
 Maintainer: Discord Maintainer Team <noreply@discord.com>
@@ -327,6 +308,25 @@ Size: 4594658
 MD5sum: 38134583efe1c8dfdc1d646ae4ac4b8e
 SHA1: ee2c00bf473935eb40b66f98b5982211b5c462f7
 SHA256: a46c23b7a1710bdbdc0afb4f9529835459e3daaf24cdc77a695502c0e45511eb
+Section: net
+Priority: optional
+Homepage: https://discord.com
+Description: Chat for Communities and Friends
+ Discord is the easiest way to communicate over voice, video, and text. Chat,
+ hang out, and stay close with your friends and communities.
+
+Package: discord
+Version: 1.0.173
+Architecture: amd64
+Maintainer: Discord Maintainer Team <noreply@discord.com>
+Installed-Size: 9796
+Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
+Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
+Filename: ./discord_1.0.173_amd64.deb
+Size: 4591502
+MD5sum: f98a493d9a7fc2e53db83c931b2d5f5c
+SHA1: fe583b5966be76d8ad911244dd13247100c874cb
+SHA256: 719f5e39bcf7bc1d9de37b1556bf717410c0f7ab340b02d51eebfedc73506c62
 Section: net
 Priority: optional
 Homepage: https://discord.com
@@ -1068,25 +1068,6 @@ Homepage: https://nextcloud.com/desktop/
 Description: Nextcloud desktop synchronization client
 
 Package: opencode
-Version: 2.4.5
-Architecture: amd64
-Maintainer: OpenCode <hello@opencode.ai>
-Installed-Size: 805228
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./opencode_2.4.5_amd64.deb
-Size: 2818
-MD5sum: d98c19afefd8b9fd69e03306f6deada1
-SHA1: c69ba376845569f61fa2fdbfc112249bc0f2c054
-SHA256: 1199e435463ba672674391cc1823d20e2c9d2ac790112ad7ab5bc8e5ccd7e38e
-Section: default
-Priority: optional
-Homepage: https://opencode.ai
-Description: The open source coding agent.
-License: MIT
-Vendor: OpenCode <hello@opencode.ai>
-
-Package: opencode
 Version: 2.4.6
 Architecture: amd64
 Maintainer: OpenCode <hello@opencode.ai>
@@ -1117,6 +1098,25 @@ Size: 2814
 MD5sum: 2f100e5e41f2fc8f9088f35d184b7026
 SHA1: fc94a0d95706b4a42b7d4b86fe4269f26c220940
 SHA256: 2dfe50c2981aa64163172c07fea9388c5358beee43444c862d4d841bd8f0cf12
+Section: default
+Priority: optional
+Homepage: https://opencode.ai
+Description: The open source coding agent.
+License: MIT
+Vendor: OpenCode <hello@opencode.ai>
+
+Package: opencode
+Version: 2.5.1
+Architecture: amd64
+Maintainer: OpenCode <hello@opencode.ai>
+Installed-Size: 807871
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./opencode_2.5.1_amd64.deb
+Size: 2814
+MD5sum: 69470e3acd466d70e0c5c76a484548f8
+SHA1: 7f19d4548924ad2ebcd603cfbcc5dbc03fafc288
+SHA256: ed4060f083387b6231d65b289658a3c38365fa0eac20b7264b5beeb38a0735d6
 Section: default
 Priority: optional
 Homepage: https://opencode.ai
@@ -1249,30 +1249,6 @@ Description: general markup converter
   external programs such as pdflatex or wkhtmltopdf).
 
 Package: pixelflasher
-Version: 11.0.0.0
-Architecture: amd64
-Maintainer: Tommy Miland <tmiland@tmiland.com>
-Installed-Size: 164888
-Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
- libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
- libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
- libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
- libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
- libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
- libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
- libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
-Recommends: android-sdk-platform-tools
-Filename: ./pixelflasher_11.0.0.0_amd64.deb
-Size: 2328
-MD5sum: bb4936580aba4880e99c6e31cc8e6458
-SHA1: c3053abd7cf316e4c2a99b95b67b4604db390b43
-SHA256: 9b3a59a18a85ebfdb4bcf2c1bb1c7e7fed2fe21f92b3087b80020a01d6d90049
-Section: utils
-Priority: optional
-Homepage: https://github.com/badabing2005/PixelFlasher
-Description: Android firmware flashing GUI for Pixel devices
-
-Package: pixelflasher
 Version: 12.0.0.0
 Architecture: amd64
 Maintainer: Tommy Miland <tmiland@tmiland.com>
@@ -1315,6 +1291,30 @@ Size: 2672
 MD5sum: 5e2e8dabdbd5d22fcf8c5f4514c17689
 SHA1: 1bdd1d37882807351b1dbd262607a5f767ea714f
 SHA256: bb730c23f42a2c2a98ebb3eb110f37284c34e9a74a3499c8312c025aa109f065
+Section: utils
+Priority: optional
+Homepage: https://github.com/badabing2005/PixelFlasher
+Description: Android firmware flashing GUI for Pixel devices
+
+Package: pixelflasher
+Version: 12.1.0.0
+Architecture: amd64
+Maintainer: Tommy Miland <tmiland@tmiland.com>
+Installed-Size: 165388
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
+ libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
+ libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
+ libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
+ libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
+ libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
+ libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
+ libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
+Recommends: android-sdk-platform-tools
+Filename: ./pixelflasher_12.1.0.0_amd64.deb
+Size: 2676
+MD5sum: 5a8650ae6c94fd0d9629108776a4fdf1
+SHA1: 2700588f7e9e2c10dde485d5b51048a74c5c016e
+SHA256: e3806d7d3db5e02cfd2976d2f1484a64aa38272f7dba9518d3c86280a5ef7017
 Section: utils
 Priority: optional
 Homepage: https://github.com/badabing2005/PixelFlasher
