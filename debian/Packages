@@ -158,26 +158,6 @@ Description: cat(1) clone with wings.
   A cat(1) clone with syntax highlighting and Git integration.
 
 Package: bitwarden
-Version: 2026.10.3
-Architecture: amd64
-Maintainer: Bitwarden Inc. <hello@bitwarden.com>
-Installed-Size: 668559
-Depends: libnotify4, libxtst6, libnss3, libxss1
-Recommends: libappindicator3-1
-Filename: ./bitwarden_2026.10.3_amd64.deb
-Size: 2148
-MD5sum: 32f11862e5d0162a06b408707c3c3474
-SHA1: d3bdc5dbae23089a01116878971d09ada75b436e
-SHA256: 5f161e6d6d81a6170ab4a9ea662d9a72cec43034f7f4bbd8d71243b76cad4515
-Section: default
-Priority: optional
-Homepage: https://bitwarden.com
-Description: A secure and free password manager for all of your devices.
-  A secure and free password manager for all of your devices.
-License: GPL-3.0
-Vendor: Bitwarden Inc. <hello@bitwarden.com>
-
-Package: bitwarden
 Version: 2026.10.4
 Architecture: amd64
 Maintainer: Bitwarden Inc. <hello@bitwarden.com>
@@ -209,6 +189,26 @@ Size: 2492
 MD5sum: a345b7f03f9cdac1936012285452626d
 SHA1: 4bd2b1dff0358e3da8f0bcf0f1c8920b22a09019
 SHA256: f4e296cb552980c57e1b1bc07c233286e3e96cc4d33f5cacee5d5397fd0c88d2
+Section: default
+Priority: optional
+Homepage: https://bitwarden.com
+Description: A secure and free password manager for all of your devices.
+  A secure and free password manager for all of your devices.
+License: GPL-3.0
+Vendor: Bitwarden Inc. <hello@bitwarden.com>
+
+Package: bitwarden
+Version: 2026.11.1
+Architecture: amd64
+Maintainer: Bitwarden Inc. <hello@bitwarden.com>
+Installed-Size: 402161
+Depends: libnotify4, libxtst6, libnss3, libxss1
+Recommends: libappindicator3-1
+Filename: ./bitwarden_2026.11.1_amd64.deb
+Size: 2820
+MD5sum: 223662d1ffc6d56e3b3383e78f29cae7
+SHA1: 06f5211f67aedebe63b60548072d5c08b762a005
+SHA256: 73933609ee33e3bc90a49172be993d56dd6281dd4fffb9da1bfe6ffe12e7ecf8
 Section: default
 Priority: optional
 Homepage: https://bitwarden.com
@@ -278,25 +278,6 @@ License: unknown
 Vendor: Anoop M D <anoop.md1421@gmail.com>
 
 Package: discord
-Version: 1.0.171
-Architecture: amd64
-Maintainer: Discord Maintainer Team <noreply@discord.com>
-Installed-Size: 9916
-Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
-Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
-Filename: ./discord_1.0.171_amd64.deb
-Size: 4621994
-MD5sum: 6ac14c6145039f5c3bc16e3a8453e585
-SHA1: e78dc2159a0606fb9ad91680e85e56ce30a7a15b
-SHA256: d9a091f1b3afbdf18ee341b52b75fbb62db21f1e18a6a87ad68da54fd6ec4a10
-Section: net
-Priority: optional
-Homepage: https://discord.com
-Description: Chat for Communities and Friends
- Discord is the easiest way to communicate over voice, video, and text. Chat,
- hang out, and stay close with your friends and communities.
-
-Package: discord
 Version: 1.0.172
 Architecture: amd64
 Maintainer: Discord Maintainer Team <noreply@discord.com>
@@ -327,6 +308,25 @@ Size: 4591502
 MD5sum: f98a493d9a7fc2e53db83c931b2d5f5c
 SHA1: fe583b5966be76d8ad911244dd13247100c874cb
 SHA256: 719f5e39bcf7bc1d9de37b1556bf717410c0f7ab340b02d51eebfedc73506c62
+Section: net
+Priority: optional
+Homepage: https://discord.com
+Description: Chat for Communities and Friends
+ Discord is the easiest way to communicate over voice, video, and text. Chat,
+ hang out, and stay close with your friends and communities.
+
+Package: discord
+Version: 1.0.174
+Architecture: amd64
+Maintainer: Discord Maintainer Team <noreply@discord.com>
+Installed-Size: 9912
+Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
+Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
+Filename: ./discord_1.0.174_amd64.deb
+Size: 4644914
+MD5sum: 4f4b899dfca977bdcda3b83439b89d9b
+SHA1: 6c4742042554ac71acf67f93ea5211de418d400e
+SHA256: be1690ce059aad06d765b3bbef77d45697e028a99cb0f77fbffce431cb129e90
 Section: net
 Priority: optional
 Homepage: https://discord.com
@@ -612,25 +612,6 @@ Homepage: https://github.com/tmiland/GNU-IceCat
 Description: GNU IceCat is the GNU version of the Firefox browser, built from source
 
 Package: goose
-Version: 1.61.0
-Architecture: amd64
-Maintainer: AAIF (Agentic AI Foundation)
-Installed-Size: 500364
-Depends: libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, libsecret-1-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs
-Recommends: libasound2t64 | libasound2 | pulseaudio
-Suggests: gnome-keyring, lsb-release
-Filename: ./goose_1.61.0_amd64.deb
-Size: 2054
-MD5sum: a5ab4af366a39c3085805b84d39c8041
-SHA1: ed8bf54ebfa2d602935c6c6c8f691d28b2b61d87
-SHA256: 8ec26676da3af958cf97d7c37ebfc1242987e2aeebfb01a82f8e01d7db2b52b3
-Section: utils
-Priority: optional
-Homepage: https://goose-docs.ai/
-Description: Goose App
- Goose App
-
-Package: goose
 Version: 1.61.1
 Architecture: amd64
 Maintainer: AAIF (Agentic AI Foundation)
@@ -662,6 +643,25 @@ Size: 2398
 MD5sum: 61afff6c863df7cacef9cac51c51fbbd
 SHA1: a408964535a94f377628fb606d692efc64abdec2
 SHA256: 81063bb5d433c93e3d1052df8c9725db4f1c290a39f7c42bab9fcbcd99518f43
+Section: utils
+Priority: optional
+Homepage: https://goose-docs.ai/
+Description: Goose App
+ Goose App
+
+Package: goose
+Version: 1.63.0
+Architecture: amd64
+Maintainer: AAIF (Agentic AI Foundation)
+Installed-Size: 500428
+Depends: libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, libsecret-1-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs
+Recommends: libasound2t64 | libasound2 | pulseaudio
+Suggests: gnome-keyring, lsb-release
+Filename: ./goose_1.63.0_amd64.deb
+Size: 2400
+MD5sum: 6cd850fa4eca076c838e963da2194c56
+SHA1: bbea6ef8b315ae36c99e0ba4bb5085c583796386
+SHA256: b79b2a38ab5616940528a9004d2d6d747a2137034e2c705559083a008955879d
 Section: utils
 Priority: optional
 Homepage: https://goose-docs.ai/
@@ -1841,7 +1841,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_3.6.2_amd64.deb
+Filename: ./teamspeak3-client_amd64-3.6.2.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
@@ -1865,7 +1865,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_amd64-3.6.2.deb
+Filename: ./teamspeak3-client_3.6.2_amd64.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
@@ -1899,6 +1899,36 @@ Size: 3844
 MD5sum: 5e548733e346c50ed9fad1d671611698
 SHA1: 637e739cc4d3ce13ca333163255a2c02a19a6fec
 SHA256: 46128a36ad5e516dc61c1aef085c46dcc8d376750e571e679f614df2746c95ef
+Section: non-free/net
+Priority: optional
+Homepage: http://www.teamviewer.com
+Description: Remote control solution.
+ TeamViewer provides an easy, fast and secure remote access solution
+ to Linux, Windows, macOS, and various other platforms.
+ .
+ TeamViewer is free for personal use.
+ You can use TeamViewer completely free of charge to access your private
+ computers or to help your friends with their computer problems.
+ .
+ To buy a license for commercial use, please visit https://www.teamviewer.com
+ .
+ This package contains Free Software components.
+ For details, see /opt/teamviewer/doc/third-party/
+
+Package: teamviewer
+Version: 15.84.8
+Architecture: amd64
+Maintainer: TeamViewer Germany GmbH <service@teamviewer.com>
+Installed-Size: 562916
+Depends: libc6 (>= 2.17), libdbus-1-3, libexpat1, libfontconfig1, libfreetype6, libglib2.0-0, libgl1, libice6, libnspr4, libnss3, libsm6, libx11-6, libx11-xcb1, libxcb1, libxcb-glx0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0, libxcb-shm0, libxcb-sync1, libxcb-xfixes0, libxcb-xinerama0, libxcb-xkb1, libxcomposite1, libxcursor1, libxdamage1, libxext6, libxfixes3, libxi6, libxkbcommon0, libxkbcommon-x11-0, libxrandr2, libxrender1, libxtst6, zlib1g, libpolkit-agent-1-0, policykit-1 | polkitd, policykit-1 | pkexec
+Recommends: ttf-liberation | fonts-liberation, xdg-utils
+Conflicts: teamviewer5, teamviewer6, teamviewer7, teamviewer8, teamviewer9, teamviewer-host
+Replaces: teamviewer5, teamviewer6, teamviewer7, teamviewer8, teamviewer9
+Filename: ./teamviewer_15.84.8_amd64.deb
+Size: 3712
+MD5sum: 6aab721ce41f51c49041d4e9734d8c5e
+SHA1: 7954ed214b0c97aecf631918638ece458138f150
+SHA256: c403bc57246a81a1719dce5a07d7f9fc84cedd52446cda75499169fb69e7443d
 Section: non-free/net
 Priority: optional
 Homepage: http://www.teamviewer.com
