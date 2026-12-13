@@ -669,20 +669,6 @@ Description: Goose App
  Goose App
 
 Package: hugo
-Version: 0.171.2
-Architecture: amd64
-Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
-Installed-Size: 59940
-Filename: ./hugo_0.171.2_amd64.deb
-Size: 22298362
-MD5sum: 2413b339db3c824b8c371e8f437abc86
-SHA1: bcb40a12b0f2989609229374078f086870c8ce14
-SHA256: 26c2469c0e923b784d7c79a13c7e25ccaabf3c719a8ad8cfd5ea4926209dcaf0
-Priority: optional
-Homepage: https://github.com/gohugoio/hugo
-Description: A fast and flexible Static Site Generator written in Go.
-
-Package: hugo
 Version: 0.172.0
 Architecture: amd64
 Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
@@ -706,6 +692,20 @@ Size: 22729302
 MD5sum: 07233946198559d2fe7e830c80d4f682
 SHA1: b37cad740e7ca5066dfbc136e59905eed1f77619
 SHA256: 2b36382516822b164f81711718b27e336333d9b0ed6d11da5f8641d8e5c8ea39
+Priority: optional
+Homepage: https://github.com/gohugoio/hugo
+Description: A fast and flexible Static Site Generator written in Go.
+
+Package: hugo
+Version: 0.172.2
+Architecture: amd64
+Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
+Installed-Size: 61660
+Filename: ./hugo_0.172.2_amd64.deb
+Size: 22699548
+MD5sum: 8d4fcc9b1bc47ff0eafe56cf001bf333
+SHA1: 69dc379182499a005de2dd9c04429ebbd498835f
+SHA256: 9e542ee24e42906d7db4230a51e95ef458f13f4ab0873f6b2be97f85956c7144
 Priority: optional
 Homepage: https://github.com/gohugoio/hugo
 Description: A fast and flexible Static Site Generator written in Go.
@@ -1706,21 +1706,6 @@ Description: modern, lightweight SSH connection manager
  for Linux and macOS, with an integrated terminal and SFTP file manager.
 
 Package: stirling-pdf
-Version: 3.3.0
-Architecture: amd64
-Maintainer: Stirling-PDF Contributors
-Installed-Size: 282747
-Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: ./stirling-pdf_3.3.0_amd64.deb
-Size: 1922
-MD5sum: 6cc07e8c897996df55109d525b14a8ad
-SHA1: 42fe7f635612be846bec42591988bc1739e2e3b6
-SHA256: 82d7be60e44fa0b8f8531c85230580cc2c9bb961528662b30fe3d30c6826c5bd
-Priority: optional
-Description: Stirling-PDF Desktop Application
- (none)
-
-Package: stirling-pdf
 Version: 3.4.0
 Architecture: amd64
 Maintainer: Stirling-PDF Contributors
@@ -1746,6 +1731,21 @@ Size: 1918
 MD5sum: 666501b0cb6453d970cc0f5d04cb6bc8
 SHA1: 7cb1f3efb6b4c252f5b97c33563ee80469b9cda7
 SHA256: bd054f8e77fa2a9b2e4f66bd798e54d0c62b7b46b26e028fbc5aae67aad172b1
+Priority: optional
+Description: Stirling-PDF Desktop Application
+ (none)
+
+Package: stirling-pdf
+Version: 3.6.0
+Architecture: amd64
+Maintainer: Stirling-PDF Contributors
+Installed-Size: 318560
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: ./stirling-pdf_3.6.0_amd64.deb
+Size: 2268
+MD5sum: d307db60cc62d525b28130ae0857cf10
+SHA1: 60bc80945cd13be50f381236899a9ebcddb2d5b3
+SHA256: 4414f68544616ac826c9c433219c77b21256e04ae5e5f849051927080c55185a
 Priority: optional
 Description: Stirling-PDF Desktop Application
  (none)
@@ -1841,7 +1841,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_amd64-3.6.2.deb
+Filename: ./teamspeak3-client_3.6.2_amd64.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
@@ -1865,7 +1865,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_3.6.2_amd64.deb
+Filename: ./teamspeak3-client_amd64-3.6.2.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
