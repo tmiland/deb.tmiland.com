@@ -494,21 +494,6 @@ Homepage: https://github.com/Maldela/fancontrol-gui
 Description: GUI for the fancontrol (lm-sensors) fan-control daemon
 
 Package: fzf
-Version: 0.74.4
-Architecture: amd64
-Maintainer: Junegunn Choi <junegunn.c@gmail.com>
-Installed-Size: 5469
-Filename: ./fzf_0.74.4_amd64.deb
-Size: 2316048
-MD5sum: bea8153e5242d672709b65dcdc06d0a5
-SHA1: f25e67d7999bcb7e7800195f5cab563678caa2f2
-SHA256: 0e8a33f32c89c4d7d2daa4975eaa15e302da8d35b846796aef2dd6461101051b
-Section: utils
-Priority: optional
-Homepage: https://github.com/junegunn/fzf
-Description: Command-line fuzzy finder
-
-Package: fzf
 Version: 0.74.5
 Architecture: amd64
 Maintainer: Junegunn Choi <junegunn.c@gmail.com>
@@ -533,6 +518,21 @@ Size: 2323990
 MD5sum: 0aaf457c5eea171a1cb14c2fc364f0da
 SHA1: 36185ed8c3b78f4680a1880e6ecc50831d5afc99
 SHA256: 0a784e98a0d6311ea36b558117640fd267f160364022732de17cd18cde728121
+Section: utils
+Priority: optional
+Homepage: https://github.com/junegunn/fzf
+Description: Command-line fuzzy finder
+
+Package: fzf
+Version: 0.76.0
+Architecture: amd64
+Maintainer: Junegunn Choi <junegunn.c@gmail.com>
+Installed-Size: 5643
+Filename: ./fzf_0.76.0_amd64.deb
+Size: 2405150
+MD5sum: 3aa5a3df3c81a1ab1d3d4d5ad8719572
+SHA1: ccc6b0af5fafd956860f7a9b978c86c445076c56
+SHA256: 9b6b395ba4ac7d71ef75542a79865006bbb3f041ae5ae6858917218ed9e15f07
 Section: utils
 Priority: optional
 Homepage: https://github.com/junegunn/fzf
@@ -669,20 +669,6 @@ Description: Goose App
  Goose App
 
 Package: hugo
-Version: 0.172.0
-Architecture: amd64
-Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
-Installed-Size: 61628
-Filename: ./hugo_0.172.0_amd64.deb
-Size: 22704116
-MD5sum: 8730a4619460dd2e7febffe10f79e740
-SHA1: a402f2970ae0abbb3f6f69d8537ff930e7704ecc
-SHA256: c9744dc3176dd74cfe4b508cfad0cabeb6f1a797f6f7d094aa2b3967b6025cb5
-Priority: optional
-Homepage: https://github.com/gohugoio/hugo
-Description: A fast and flexible Static Site Generator written in Go.
-
-Package: hugo
 Version: 0.172.1
 Architecture: amd64
 Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
@@ -706,6 +692,20 @@ Size: 22699548
 MD5sum: 8d4fcc9b1bc47ff0eafe56cf001bf333
 SHA1: 69dc379182499a005de2dd9c04429ebbd498835f
 SHA256: 9e542ee24e42906d7db4230a51e95ef458f13f4ab0873f6b2be97f85956c7144
+Priority: optional
+Homepage: https://github.com/gohugoio/hugo
+Description: A fast and flexible Static Site Generator written in Go.
+
+Package: hugo
+Version: 0.172.3
+Architecture: amd64
+Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
+Installed-Size: 61668
+Filename: ./hugo_0.172.3_amd64.deb
+Size: 22675486
+MD5sum: d6714dae3d51ebabfe0cc5210b666247
+SHA1: b3ea91e208bc9b79d3ae237152579286b1f923df
+SHA256: e11b3a4433f2812d7fbdb6f7ea87ab2cec47f76a06493b480a32f7201775c131
 Priority: optional
 Homepage: https://github.com/gohugoio/hugo
 Description: A fast and flexible Static Site Generator written in Go.
