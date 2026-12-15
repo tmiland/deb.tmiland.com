@@ -387,26 +387,6 @@ Description: Debian package archiving tool
  upgrade it.
 
 Package: draw.io
-Version: 32.6.10
-Architecture: amd64
-Maintainer: draw.io <desktop@draw.io>
-Installed-Size: 352494
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./drawio_32.6.10_amd64.deb
-Size: 2486
-MD5sum: afa80fa016901555ec30a93bc46f9688
-SHA1: 28366014413514b28da97c6b8ba0991c52471dad
-SHA256: ac7f64d5537a84032812b7ae80934051e9f1fc70c5b1d0223e52f51d0f208436
-Section: default
-Priority: optional
-Homepage: https://github.com/jgraph/drawio
-Description:
-  draw.io desktop
-License: GPL-3.0-only
-Vendor: draw.io <desktop@draw.io>
-
-Package: draw.io
 Version: 32.7.4
 Architecture: amd64
 Maintainer: draw.io <desktop@draw.io>
@@ -438,6 +418,26 @@ Size: 2800
 MD5sum: 6bff0beb42089e03ad507731d60857fc
 SHA1: be4dd323b6ee84fd182c18af2d9c9183d92e529c
 SHA256: f74c703d2efb5ba1e85f654f33ddc175d4fdfd4db30f2d04f8d36e8b82538271
+Section: default
+Priority: optional
+Homepage: https://github.com/jgraph/drawio
+Description:
+  draw.io desktop
+License: GPL-3.0-only
+Vendor: draw.io <desktop@draw.io>
+
+Package: draw.io
+Version: 32.8.8
+Architecture: amd64
+Maintainer: draw.io <desktop@draw.io>
+Installed-Size: 364409
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./drawio_32.8.8_amd64.deb
+Size: 2798
+MD5sum: 8936db01eb7b00a1728cd3c89992d758
+SHA1: b61da3f2a5846b25a55eba59efba802f5371e65a
+SHA256: 5c2b9eadaecf5959c2fe26e1cf1916d403bf1f8bd26a72e1dfd118ca26a286b6
 Section: default
 Priority: optional
 Homepage: https://github.com/jgraph/drawio
@@ -1841,7 +1841,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_3.6.2_amd64.deb
+Filename: ./teamspeak3-client_amd64-3.6.2.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
@@ -1865,7 +1865,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_amd64-3.6.2.deb
+Filename: ./teamspeak3-client_3.6.2_amd64.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
@@ -1929,6 +1929,36 @@ Size: 3712
 MD5sum: 6aab721ce41f51c49041d4e9734d8c5e
 SHA1: 7954ed214b0c97aecf631918638ece458138f150
 SHA256: c403bc57246a81a1719dce5a07d7f9fc84cedd52446cda75499169fb69e7443d
+Section: non-free/net
+Priority: optional
+Homepage: http://www.teamviewer.com
+Description: Remote control solution.
+ TeamViewer provides an easy, fast and secure remote access solution
+ to Linux, Windows, macOS, and various other platforms.
+ .
+ TeamViewer is free for personal use.
+ You can use TeamViewer completely free of charge to access your private
+ computers or to help your friends with their computer problems.
+ .
+ To buy a license for commercial use, please visit https://www.teamviewer.com
+ .
+ This package contains Free Software components.
+ For details, see /opt/teamviewer/doc/third-party/
+
+Package: teamviewer
+Version: 15.85.3
+Architecture: amd64
+Maintainer: TeamViewer Germany GmbH <service@teamviewer.com>
+Installed-Size: 534704
+Depends: libc6 (>= 2.17), libdbus-1-3, libegl1, libexpat1, libfontconfig1, libfreetype6, libglib2.0-0, libgl1, libice6, libnspr4, libnss3, libsm6, libwayland-cursor0, libwayland-egl1, libwayland-server0, libx11-6, libx11-xcb1, libxcb1, libxcb-glx0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1, libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0, libxcb-shm0, libxcb-sync1, libxcb-xfixes0, libxcb-xinerama0, libxcb-xkb1, libxcomposite1, libxcursor1, libxdamage1, libxext6, libxfixes3, libxi6, libxkbcommon0, libxkbcommon-x11-0, libxkbfile1, libxrandr2, libxrender1, libxtst6, zlib1g, libpolkit-agent-1-0, policykit-1 | polkitd, policykit-1 | pkexec , libgbm1, libxcb-dri3-0
+Recommends: ttf-liberation | fonts-liberation, xdg-utils
+Conflicts: teamviewer5, teamviewer6, teamviewer7, teamviewer8, teamviewer9, teamviewer-host
+Replaces: teamviewer5, teamviewer6, teamviewer7, teamviewer8, teamviewer9
+Filename: ./teamviewer_15.85.3_amd64.deb
+Size: 3750
+MD5sum: 75fad5f8cce28f7c6c8f29aeae7074b4
+SHA1: badad57c0c65b706099f3ebd36b495bad2075db5
+SHA256: e3f3fb23a074203669094ae8b41e8a481bcb3a9a05cd20ef1fce5c40f19a0130
 Section: non-free/net
 Priority: optional
 Homepage: http://www.teamviewer.com
