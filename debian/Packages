@@ -1014,24 +1014,6 @@ License: unknown
 Vendor: MarkText Contributors
 
 Package: nextcloud-desktop
-Version: 35.0.2
-Architecture: amd64
-Maintainer: Tommy Miland <tmiland@tmiland.com>
-Installed-Size: 197776
-Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6, libcom-err2, libfontconfig1, libfreetype6, libx11-6, libx11-xcb1, libxcb1, libgl1, libegl1, libopengl0
-Conflicts: nextcloud-desktop-common
-Replaces: nextcloud-desktop-common
-Filename: ./nextcloud-desktop_35.0.2_amd64.deb
-Size: 2128
-MD5sum: 52b55136dff8400dafcb04fae3b3991a
-SHA1: 519be0588e7f315ae9fdad89e2ff73cd7ccbbb6b
-SHA256: bfeedf6f97cd8670758ef1df586537810844e42ce3e92b5f69342dda47806350
-Section: utils
-Priority: optional
-Homepage: https://nextcloud.com/desktop/
-Description: Nextcloud desktop synchronization client
-
-Package: nextcloud-desktop
 Version: 35.0.3
 Architecture: amd64
 Maintainer: Tommy Miland <tmiland@tmiland.com>
@@ -1062,6 +1044,24 @@ Size: 2470
 MD5sum: 52469a8de2c4ac5a0d38b7168aaca10b
 SHA1: 532e9d40999259aafade5e2f28adc7483559770c
 SHA256: 12b3ea1071550b58c00cb2348174004f066d0dfaf905a837d600ea90fd26bd05
+Section: utils
+Priority: optional
+Homepage: https://nextcloud.com/desktop/
+Description: Nextcloud desktop synchronization client
+
+Package: nextcloud-desktop
+Version: 35.0.6
+Architecture: amd64
+Maintainer: Tommy Miland <tmiland@tmiland.com>
+Installed-Size: 200016
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6, libcom-err2, libfontconfig1, libfreetype6, libx11-6, libx11-xcb1, libxcb1, libgl1, libegl1, libopengl0
+Conflicts: nextcloud-desktop-common
+Replaces: nextcloud-desktop-common
+Filename: ./nextcloud-desktop_35.0.6_amd64.deb
+Size: 2466
+MD5sum: 91052b21fac34dd1fa81657aec10f72d
+SHA1: 5416ae6be10025a2e4750c2323a7c2c5e2f390ce
+SHA256: 19eba8efc09570a4b923b695abcf6fb6a2441ace5c6ea490036b94ecb4677dae
 Section: utils
 Priority: optional
 Homepage: https://nextcloud.com/desktop/
@@ -1249,30 +1249,6 @@ Description: general markup converter
   external programs such as pdflatex or wkhtmltopdf).
 
 Package: pixelflasher
-Version: 12.1.0.0
-Architecture: amd64
-Maintainer: Tommy Miland <tmiland@tmiland.com>
-Installed-Size: 165388
-Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
- libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
- libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
- libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
- libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
- libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
- libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
- libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
-Recommends: android-sdk-platform-tools
-Filename: ./pixelflasher_12.1.0.0_amd64.deb
-Size: 2676
-MD5sum: 5a8650ae6c94fd0d9629108776a4fdf1
-SHA1: 2700588f7e9e2c10dde485d5b51048a74c5c016e
-SHA256: e3806d7d3db5e02cfd2976d2f1484a64aa38272f7dba9518d3c86280a5ef7017
-Section: utils
-Priority: optional
-Homepage: https://github.com/badabing2005/PixelFlasher
-Description: Android firmware flashing GUI for Pixel devices
-
-Package: pixelflasher
 Version: 12.2.0.0
 Architecture: amd64
 Maintainer: Tommy Miland <tmiland@tmiland.com>
@@ -1315,6 +1291,30 @@ Size: 2678
 MD5sum: 0e4d6ce1171e13e11b67dabfd0c81306
 SHA1: 576f4cf592375eb745342ae04370fe6ab9c0f9e4
 SHA256: 908b6ab52cf0990d2c2e61c16c9930f9b13cfb7449f889dabe7754368fcc4c9e
+Section: utils
+Priority: optional
+Homepage: https://github.com/badabing2005/PixelFlasher
+Description: Android firmware flashing GUI for Pixel devices
+
+Package: pixelflasher
+Version: 12.3.1.0
+Architecture: amd64
+Maintainer: Tommy Miland <tmiland@tmiland.com>
+Installed-Size: 165408
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
+ libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
+ libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
+ libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
+ libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
+ libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
+ libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
+ libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
+Recommends: android-sdk-platform-tools
+Filename: ./pixelflasher_12.3.1.0_amd64.deb
+Size: 2678
+MD5sum: cc027933eeeaf56ae3b9d8defbf6fde6
+SHA1: 318da8a45ef4670a8e6cb2708637a9acb6e688ce
+SHA256: 93d4a1f39a2dd97b108f4dd2670543d94cd34279be98e97919ebfd0ed00fc3f9
 Section: utils
 Priority: optional
 Homepage: https://github.com/badabing2005/PixelFlasher
@@ -1841,7 +1841,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_amd64-3.6.2.deb
+Filename: ./teamspeak3-client_3.6.2_amd64.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
@@ -1865,7 +1865,7 @@ Package: teamspeak3-client
 Version: 3.6.2
 Architecture: amd64
 Maintainer: Tommy Miland (tmiland) <kontakt@tmiland.com>
-Filename: ./teamspeak3-client_3.6.2_amd64.deb
+Filename: ./teamspeak3-client_amd64-3.6.2.deb
 Size: 1388
 MD5sum: 6e073efd2f65017122f10bdd81529b00
 SHA1: c157ed36b11276a554d0abae8b1d69110cba1c31
