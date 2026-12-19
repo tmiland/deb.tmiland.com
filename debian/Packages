@@ -539,25 +539,6 @@ Homepage: https://github.com/junegunn/fzf
 Description: Command-line fuzzy finder
 
 Package: github-desktop
-Version: 3.7.1.0
-Architecture: amd64
-Maintainer: Pol Rivero <admin@desktop-plus.org>
-Installed-Size: 642187
-Depends: libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin, libcurl3 | libcurl4, libsecret-1-0, gnome-keyring
-Recommends: pulseaudio | libasound2
-Suggests: gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release
-Filename: ./github-desktop_3.7.1.0_amd64.deb
-Size: 2756
-MD5sum: 63d9bd7c8a2f7daa097341b94b97f1ee
-SHA1: 7d2c330e26de042d223a29420dc11311442ff69c
-SHA256: 0af6a305ad4301f6dff5f85d0a4b6b5de0ae3080cf453a32d7d7a3962f3fd8a2
-Section: GNOME;GTK;Development
-Priority: extra
-Homepage: https://desktop-plus.org
-Description: GitHub Desktop fork with advanced functionality and improvements.
- GitHub Desktop fork with advanced functionality and improvements.
-
-Package: github-desktop
 Version: 3.7.2.0
 Architecture: amd64
 Maintainer: Pol Rivero <admin@desktop-plus.org>
@@ -589,6 +570,25 @@ Size: 3098
 MD5sum: 6bc6eb301f3f4c1e739138ba3fc0b541
 SHA1: ee47e4baec50e2c0b82097ace1322749f0342f06
 SHA256: 715363645b7a551b23c7839b3832e2f13b8263bb9208b62174f5e67599c58870
+Section: GNOME;GTK;Development
+Priority: extra
+Homepage: https://desktop-plus.org
+Description: GitHub Desktop fork with advanced functionality and improvements.
+ GitHub Desktop fork with advanced functionality and improvements.
+
+Package: github-desktop
+Version: 4.0.2.0
+Architecture: amd64
+Maintainer: Pol Rivero <admin@desktop-plus.org>
+Installed-Size: 630448
+Depends: libgtk-3-0, libnotify4, libnss3, xdg-utils, libatspi2.0-0, libdrm2, libgbm1, libxcb-dri3-0, kde-cli-tools | kde-runtime | trash-cli | libglib2.0-bin | gvfs-bin, libcurl3 | libcurl4, libsecret-1-0, gnome-keyring
+Recommends: pulseaudio | libasound2
+Suggests: gir1.2-gnomekeyring-1.0, libgnome-keyring0, lsb-release
+Filename: ./github-desktop_4.0.2.0_amd64.deb
+Size: 3096
+MD5sum: 784f37d9ea462d206a0f3ec656f6a70a
+SHA1: 4ef5865fa064dc6c422cc267e3af340522fdee12
+SHA256: 8749e484aadba6268173627a7c7772377205000b43a2d54e35caa731f6f13dd2
 Section: GNOME;GTK;Development
 Priority: extra
 Homepage: https://desktop-plus.org
@@ -1539,7 +1539,7 @@ Architecture: all
 Maintainer: Johannes Pohl <snapweb@badaix.de>
 Installed-Size: 1209
 Depends: debconf (>= 0.5) | debconf-2.0
-Filename: ./snapweb_0.9.3_all.deb
+Filename: ./snapweb_0.9.3-1_all.deb
 Size: 488024
 MD5sum: 36c288229346c71973aeda6ce82b4aed
 SHA1: 95cd2e5ea77274eb9fca8ed4c3d73c882c6120c5
@@ -1556,7 +1556,7 @@ Architecture: all
 Maintainer: Johannes Pohl <snapweb@badaix.de>
 Installed-Size: 1209
 Depends: debconf (>= 0.5) | debconf-2.0
-Filename: ./snapweb_0.9.3-1_all.deb
+Filename: ./snapweb_0.9.3_all.deb
 Size: 488024
 MD5sum: 36c288229346c71973aeda6ce82b4aed
 SHA1: 95cd2e5ea77274eb9fca8ed4c3d73c882c6120c5
