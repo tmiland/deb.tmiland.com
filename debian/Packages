@@ -387,26 +387,6 @@ Description: Debian package archiving tool
  upgrade it.
 
 Package: draw.io
-Version: 32.7.4
-Architecture: amd64
-Maintainer: draw.io <desktop@draw.io>
-Installed-Size: 357858
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./drawio_32.7.4_amd64.deb
-Size: 2482
-MD5sum: e24c27c0570fc293bda7be4699a2b54c
-SHA1: 43589783ed850f8a40a19fc8adddff436932c4fa
-SHA256: b2ad3912cd5a94fa8f5ae1e45cb55d87fb67acd21fce465a1283eb21840112f2
-Section: default
-Priority: optional
-Homepage: https://github.com/jgraph/drawio
-Description:
-  draw.io desktop
-License: GPL-3.0-only
-Vendor: draw.io <desktop@draw.io>
-
-Package: draw.io
 Version: 32.8.0
 Architecture: amd64
 Maintainer: draw.io <desktop@draw.io>
@@ -438,6 +418,26 @@ Size: 2798
 MD5sum: 8936db01eb7b00a1728cd3c89992d758
 SHA1: b61da3f2a5846b25a55eba59efba802f5371e65a
 SHA256: 5c2b9eadaecf5959c2fe26e1cf1916d403bf1f8bd26a72e1dfd118ca26a286b6
+Section: default
+Priority: optional
+Homepage: https://github.com/jgraph/drawio
+Description:
+  draw.io desktop
+License: GPL-3.0-only
+Vendor: draw.io <desktop@draw.io>
+
+Package: draw.io
+Version: 33.0.6
+Architecture: amd64
+Maintainer: draw.io <desktop@draw.io>
+Installed-Size: 365352
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./drawio_33.0.6_amd64.deb
+Size: 2798
+MD5sum: 8aee68221a939a4ed14fc67ed89041ef
+SHA1: d659771239121b0c227c98e37a49bbcc3314ccdd
+SHA256: e8f7de0c5dc0096f1d1ca07c8a0b9d2b6334c765c05c231597da9e3718afd95b
 Section: default
 Priority: optional
 Homepage: https://github.com/jgraph/drawio
@@ -731,26 +731,6 @@ License: MIT
 Vendor: ZEIT, Inc. <team@zeit.co>
 
 Package: joplin
-Version: 3.7.21
-Architecture: amd64
-Maintainer: Joplin Team <no-reply@joplinapp.org>
-Installed-Size: 625641
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./joplin_3.7.21_amd64.deb
-Size: 2234
-MD5sum: d24c0d7ccf730b8886204043e4d02a39
-SHA1: 947ebeb3ddd8fc830285082cb35613d2c8711cae
-SHA256: 81148837cdb7e82ca3443958ef2bf1be991b66fec467439b5565badedbad42e3
-Section: default
-Priority: optional
-Homepage: https://github.com/laurent22/joplin#readme
-Description:
-  Joplin for Desktop
-License: AGPL-3.0-or-later
-Vendor: Joplin Team <no-reply@joplinapp.org>
-
-Package: joplin
 Version: 3.7.22
 Architecture: amd64
 Maintainer: Joplin Team <no-reply@joplinapp.org>
@@ -782,6 +762,26 @@ Size: 2516
 MD5sum: 070f5a57f6a98b14d25d7843cc451100
 SHA1: 0aa100a3df97f46eef6d718afa8b6c5247e25100
 SHA256: 373afa25dfa018d62fc45a9f1776fd9f1734171d79afab92aa011d7c30e127ba
+Section: default
+Priority: optional
+Homepage: https://github.com/laurent22/joplin#readme
+Description:
+  Joplin for Desktop
+License: AGPL-3.0-or-later
+Vendor: Joplin Team <no-reply@joplinapp.org>
+
+Package: joplin
+Version: 3.7.27
+Architecture: amd64
+Maintainer: Joplin Team <no-reply@joplinapp.org>
+Installed-Size: 636717
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./joplin_3.7.27_amd64.deb
+Size: 2836
+MD5sum: f930856d6781647a6f5302b5b0de2c22
+SHA1: 642cfd7807f123f9500e942fe190b7859f05bc50
+SHA256: 35f5282147c7473b4a653462cc4a19b48ca89c00095311eb34eb65db2b2d4530
 Section: default
 Priority: optional
 Homepage: https://github.com/laurent22/joplin#readme
@@ -1539,7 +1539,7 @@ Architecture: all
 Maintainer: Johannes Pohl <snapweb@badaix.de>
 Installed-Size: 1209
 Depends: debconf (>= 0.5) | debconf-2.0
-Filename: ./snapweb_0.9.3_all.deb
+Filename: ./snapweb_0.9.3-1_all.deb
 Size: 488024
 MD5sum: 36c288229346c71973aeda6ce82b4aed
 SHA1: 95cd2e5ea77274eb9fca8ed4c3d73c882c6120c5
@@ -1556,7 +1556,7 @@ Architecture: all
 Maintainer: Johannes Pohl <snapweb@badaix.de>
 Installed-Size: 1209
 Depends: debconf (>= 0.5) | debconf-2.0
-Filename: ./snapweb_0.9.3-1_all.deb
+Filename: ./snapweb_0.9.3_all.deb
 Size: 488024
 MD5sum: 36c288229346c71973aeda6ce82b4aed
 SHA1: 95cd2e5ea77274eb9fca8ed4c3d73c882c6120c5
