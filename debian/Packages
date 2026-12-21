@@ -807,6 +807,23 @@ SHA256: 44f25c6e95ad6d0fb869b36ae10c593bb22b7d021cd3f1f282cc677ed883248d
 Homepage: https://github.com/ilya-zlobintsev/lact
 Description: GPU control utility
 
+Package: lact
+Version: 0.10.2-0
+Architecture: amd64
+Essential: no
+Maintainer: ilya-zlobintsev
+Installed-Size: 11852
+Depends: libdrm2, libgtk-4-1, hwdata, libadwaita-1-0, clinfo, libdisplay-info2, vulkan-tools, libdrm-amdgpu1
+Conflicts: lact-headless
+Provides: lact
+Filename: ./lact_0.10.2_amd64.deb
+Size: 3882892
+MD5sum: b75f405853a7a76708826718afcc1d6b
+SHA1: 61641487047ec36d0cd5ce15b9d89579a2b23044
+SHA256: 899efdf0d0259119cc1f39e99c8427facd8888f8a99af57a1fd600b0d1e2c5a0
+Homepage: https://github.com/ilya-zlobintsev/lact
+Description: GPU control utility
+
 Package: libhidapi-hotplug-hidraw0
 Source: hidapi-hotplug
 Version: 0.15.0-1
@@ -1372,6 +1389,20 @@ SHA256: e4afde8ea9e232b95c6769d4cf878c101244ed5e9b911bd868053f348fd886ab
 Section: utils
 Priority: optional
 Description: CLI tool from upstream rocm-cli (upstream version 0.3.0)
+
+Package: rocm-cli
+Version: 0.3.1
+Architecture: amd64
+Maintainer: Tommy Miland <kontakt@tmiland.com>
+Installed-Size: 55151
+Filename: ./rocm-cli_0.3.1_amd64.deb
+Size: 14482482
+MD5sum: 4c64290eb357a10370af054b8e5132fa
+SHA1: c18d298a29db90155d6e4e4dd87e8c870abda7b1
+SHA256: b2e3c16c96b88099f1e50737090b2a42a49c29f77421f1d173c4409e316d6629
+Section: utils
+Priority: optional
+Description: CLI tool from upstream rocm-cli (upstream version 0.3.1)
 
 Package: rustdesk
 Version: 1.5.3
