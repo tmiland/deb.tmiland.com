@@ -1303,25 +1303,6 @@ Homepage: https://github.com/badabing2005/PixelFlasher
 Description: Android firmware flashing GUI for Pixel devices
 
 Package: protonmail-bridge
-Version: 3.27.0-1
-Architecture: amd64
-Maintainer: Proton AG (Proton Mail Bridge developers) <bridge@protonmail.ch>
-Installed-Size: 205600
-Depends: libxcb-cursor0, libegl1, libopengl0, libc6, libsecret-1-0, libglib2.0-0, libstdc++6, libgcc1, libpulse-mainloop-glib0, fonts-dejavu, libfido2-1
-Suggests: pass, gnome-keyring
-Filename: ./protonmail-bridge_3.27.0_amd64.deb
-Size: 1828
-MD5sum: 8ee2e591b52150bd5e896b5cd01c3f0f
-SHA1: 3bcc78ef6239160415052a1f5b168697178b30c1
-SHA256: 10360f3247d09724938d134c61aca983b9d9b5a4f33fc3a339b86ad4c597abc3
-Section: default
-Priority: optional
-Homepage: https://proton.me/mail/bridge
-Description: Proton Mail Bridge is a desktop application that runs in the background, encrypting and decrypting messages as they enter and leave your computer.
-License: GPLv3
-Vendor: Proton AG
-
-Package: protonmail-bridge
 Version: 3.27.1-1
 Architecture: amd64
 Maintainer: Proton AG (Proton Mail Bridge developers) <bridge@protonmail.ch>
@@ -1352,6 +1333,25 @@ Size: 2120
 MD5sum: ee3694c4cc1285d5767e69121833f2b2
 SHA1: b67ac810bfd0c5fab27f4cb601be788d26ad9615
 SHA256: ee3e408c107394bd28568f64e4d34150ad5759594e37cae75a5d70df41340eda
+Section: default
+Priority: optional
+Homepage: https://proton.me/mail/bridge
+Description: Proton Mail Bridge is a desktop application that runs in the background, encrypting and decrypting messages as they enter and leave your computer.
+License: GPLv3
+Vendor: Proton AG
+
+Package: protonmail-bridge
+Version: 3.27.3-1
+Architecture: amd64
+Maintainer: Proton AG (Proton Mail Bridge developers) <bridge@protonmail.ch>
+Installed-Size: 205674
+Depends: libxcb-cursor0, libegl1, libopengl0, libc6, libsecret-1-0, libglib2.0-0, libstdc++6, libgcc1, libpulse-mainloop-glib0, fonts-dejavu, libfido2-1
+Suggests: pass, gnome-keyring
+Filename: ./protonmail-bridge_3.27.3_amd64.deb
+Size: 2462
+MD5sum: aee32809d7ccbbceb5163635c25e7039
+SHA1: 61a4fa32cebce539c1a233154ecb2045036a851e
+SHA256: d24643efdb4f10b8eb45e928bd27de64c7a7bac605935d1f6472e1040700d6a6
 Section: default
 Priority: optional
 Homepage: https://proton.me/mail/bridge
