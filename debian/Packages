@@ -1085,19 +1085,6 @@ Homepage: https://nextcloud.com/desktop/
 Description: Nextcloud desktop synchronization client
 
 Package: opencode
-Version: 2.6.4
-Architecture: amd64
-Maintainer: Anomaly <support@opencode.ai>
-Depends: libc6, libgcc-s1, libstdc++6, libasound2t64 | libasound2, libfontconfig1, libxkbcommon0, libwayland-client0, libx11-6, libnss3, libnspr4, libatk1.0-0t64 | libatk1.0-0, libatk-bridge2.0-0t64 | libatk-bridge2.0-0, libcups2t64 | libcups2, libdrm2, libdbus-1-3, libxcomposite1, libxdamage1, libxfixes3, libxrandr2, libgbm1, libpango-1.0-0, libcairo2
-Replaces: opencode
-Filename: ./opencode_2.6.4_amd64.deb
-Size: 2678
-MD5sum: 04bb0507466265e2ad3f453438d5e498
-SHA1: af0644091e3113d4e3b109c1eb2712fb74a9c5db
-SHA256: c2a0dad8cddb0841043c6850a0d8e2e6cdbc30164e50a6be8bf8c315a12dab89
-Description: The open source coding agent.
-
-Package: opencode
 Version: 2.6.5
 Architecture: amd64
 Maintainer: Anomaly <support@opencode.ai>
@@ -1121,6 +1108,19 @@ Size: 2674
 MD5sum: 7b89a5740113508607472492be4aaeae
 SHA1: f6238c364707f2d1358a050dd16fe8e0657ece2a
 SHA256: c07c764ad4b7253bca791b54e6096cc91104ea1177794e39db1c2194eea4e2b2
+Description: The open source coding agent.
+
+Package: opencode
+Version: 2.6.7
+Architecture: amd64
+Maintainer: Anomaly <support@opencode.ai>
+Depends: libc6, libgcc-s1, libstdc++6, libasound2t64 | libasound2, libfontconfig1, libxkbcommon0, libwayland-client0, libx11-6, libnss3, libnspr4, libatk1.0-0t64 | libatk1.0-0, libatk-bridge2.0-0t64 | libatk-bridge2.0-0, libcups2t64 | libcups2, libdrm2, libdbus-1-3, libxcomposite1, libxdamage1, libxfixes3, libxrandr2, libgbm1, libpango-1.0-0, libcairo2
+Replaces: opencode
+Filename: ./opencode_2.6.7_amd64.deb
+Size: 2680
+MD5sum: e934739bea816da8c4405145475972fa
+SHA1: 00bb802dc16ead2a437f01888c248094dfabae25
+SHA256: e67502a3411c3341c9b8e0f6a5b50c3cbb240d68882d236968f2d069e36f34bd
 Description: The open source coding agent.
 
 Package: openrgb
