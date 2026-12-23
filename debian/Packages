@@ -1031,24 +1031,6 @@ License: unknown
 Vendor: MarkText Contributors
 
 Package: nextcloud-desktop
-Version: 35.0.3
-Architecture: amd64
-Maintainer: Tommy Miland <tmiland@tmiland.com>
-Installed-Size: 197804
-Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6, libcom-err2, libfontconfig1, libfreetype6, libx11-6, libx11-xcb1, libxcb1, libgl1, libegl1, libopengl0
-Conflicts: nextcloud-desktop-common
-Replaces: nextcloud-desktop-common
-Filename: ./nextcloud-desktop_35.0.3_amd64.deb
-Size: 2130
-MD5sum: 723a38b172cb5b51445e22d76d997ca0
-SHA1: ff515b6efeb4be946d1f717b02b07e7dfda19111
-SHA256: 79e8c6aec4a23804d895dab961c59a9f69d050e8aa78ac1ddb03f712ac65c43c
-Section: utils
-Priority: optional
-Homepage: https://nextcloud.com/desktop/
-Description: Nextcloud desktop synchronization client
-
-Package: nextcloud-desktop
 Version: 35.0.5
 Architecture: amd64
 Maintainer: Tommy Miland <tmiland@tmiland.com>
@@ -1079,6 +1061,24 @@ Size: 2466
 MD5sum: 91052b21fac34dd1fa81657aec10f72d
 SHA1: 5416ae6be10025a2e4750c2323a7c2c5e2f390ce
 SHA256: 19eba8efc09570a4b923b695abcf6fb6a2441ace5c6ea490036b94ecb4677dae
+Section: utils
+Priority: optional
+Homepage: https://nextcloud.com/desktop/
+Description: Nextcloud desktop synchronization client
+
+Package: nextcloud-desktop
+Version: 35.0.7
+Architecture: amd64
+Maintainer: Tommy Miland <tmiland@tmiland.com>
+Installed-Size: 199844
+Depends: libc6 (>= 2.34), libgcc-s1, libstdc++6, libcom-err2, libfontconfig1, libfreetype6, libx11-6, libx11-xcb1, libxcb1, libgl1, libegl1, libopengl0
+Conflicts: nextcloud-desktop-common
+Replaces: nextcloud-desktop-common
+Filename: ./nextcloud-desktop_35.0.7_amd64.deb
+Size: 2472
+MD5sum: bb85d74f00ba2531137e60922c449590
+SHA1: 6628c223444833a2267daa5a64be631f00092776
+SHA256: 46d7958cfa58658bfa8ba0bd38d7d3e1e013881d066ad4befa13fb74e504c1dc
 Section: utils
 Priority: optional
 Homepage: https://nextcloud.com/desktop/
