@@ -278,25 +278,6 @@ License: unknown
 Vendor: Anoop M D <anoop.md1421@gmail.com>
 
 Package: discord
-Version: 1.0.174
-Architecture: amd64
-Maintainer: Discord Maintainer Team <noreply@discord.com>
-Installed-Size: 9912
-Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
-Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
-Filename: ./discord_1.0.174_amd64.deb
-Size: 4644914
-MD5sum: 4f4b899dfca977bdcda3b83439b89d9b
-SHA1: 6c4742042554ac71acf67f93ea5211de418d400e
-SHA256: be1690ce059aad06d765b3bbef77d45697e028a99cb0f77fbffce431cb129e90
-Section: net
-Priority: optional
-Homepage: https://discord.com
-Description: Chat for Communities and Friends
- Discord is the easiest way to communicate over voice, video, and text. Chat,
- hang out, and stay close with your friends and communities.
-
-Package: discord
 Version: 1.0.175
 Architecture: amd64
 Maintainer: Discord Maintainer Team <noreply@discord.com>
@@ -327,6 +308,25 @@ Size: 4646178
 MD5sum: 1aa9b451346e88ba33b13ab761aaa40f
 SHA1: c3e468ab1d5a60093f42ed8f2bd9955417649417
 SHA256: 732a5141ef8f2f05aeff5e9809c4ddfd6b4ca9b137bcb92369ac86247e6fce42
+Section: net
+Priority: optional
+Homepage: https://discord.com
+Description: Chat for Communities and Friends
+ Discord is the easiest way to communicate over voice, video, and text. Chat,
+ hang out, and stay close with your friends and communities.
+
+Package: discord
+Version: 1.0.177
+Architecture: amd64
+Maintainer: Discord Maintainer Team <noreply@discord.com>
+Installed-Size: 9912
+Depends: libc6, libasound2, libatk1.0-0, libatk-bridge2.0-0, libatspi2.0-0, libatomic1, libcairo2, libdbus-1-3, libexpat1, libgbm1, libglib2.0-0, libgtk-3-0, libnotify4, libnspr4, libnss3, libpango-1.0-0, libstdc++6, libudev1, libx11-6, libxcb1, libxcomposite1, libxdamage1, libxext6, libxfixes3, libxkbcommon0, libxrandr2
+Recommends: libunity9, libva2, libpipewire-0.3-0, libxkbcommon-x11-0
+Filename: ./discord_1.0.177_amd64.deb
+Size: 4646180
+MD5sum: 46bbb1b808a8e2aa867c0f239d86611e
+SHA1: 52c38afe14a48d9cc7aa3a3b39871ebca2aa5bae
+SHA256: fa63dab2d34a6c45060930816adb97d32d224f6d02c0e3900231fa6352b60e71
 Section: net
 Priority: optional
 Homepage: https://discord.com
