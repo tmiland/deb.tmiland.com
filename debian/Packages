@@ -387,26 +387,6 @@ Description: Debian package archiving tool
  upgrade it.
 
 Package: draw.io
-Version: 32.8.0
-Architecture: amd64
-Maintainer: draw.io <desktop@draw.io>
-Installed-Size: 373236
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./drawio_32.8.0_amd64.deb
-Size: 2800
-MD5sum: 6bff0beb42089e03ad507731d60857fc
-SHA1: be4dd323b6ee84fd182c18af2d9c9183d92e529c
-SHA256: f74c703d2efb5ba1e85f654f33ddc175d4fdfd4db30f2d04f8d36e8b82538271
-Section: default
-Priority: optional
-Homepage: https://github.com/jgraph/drawio
-Description:
-  draw.io desktop
-License: GPL-3.0-only
-Vendor: draw.io <desktop@draw.io>
-
-Package: draw.io
 Version: 32.8.8
 Architecture: amd64
 Maintainer: draw.io <desktop@draw.io>
@@ -438,6 +418,26 @@ Size: 2798
 MD5sum: 8aee68221a939a4ed14fc67ed89041ef
 SHA1: d659771239121b0c227c98e37a49bbcc3314ccdd
 SHA256: e8f7de0c5dc0096f1d1ca07c8a0b9d2b6334c765c05c231597da9e3718afd95b
+Section: default
+Priority: optional
+Homepage: https://github.com/jgraph/drawio
+Description:
+  draw.io desktop
+License: GPL-3.0-only
+Vendor: draw.io <desktop@draw.io>
+
+Package: draw.io
+Version: 33.0.9
+Architecture: amd64
+Maintainer: draw.io <desktop@draw.io>
+Installed-Size: 362352
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./drawio_33.0.9_amd64.deb
+Size: 2800
+MD5sum: 44d8d2817303e37c25af153135fffb85
+SHA1: 6007a10381411a66c75725f82ca7c0c1a7f0a78e
+SHA256: 6723844eb0753132d4449f932e98af8eb6518b641cfbe1a096922e63b4ef464e
 Section: default
 Priority: optional
 Homepage: https://github.com/jgraph/drawio
