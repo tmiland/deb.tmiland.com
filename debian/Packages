@@ -669,20 +669,6 @@ Description: Goose App
  Goose App
 
 Package: hugo
-Version: 0.172.3
-Architecture: amd64
-Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
-Installed-Size: 61668
-Filename: ./hugo_0.172.3_amd64.deb
-Size: 22675486
-MD5sum: d6714dae3d51ebabfe0cc5210b666247
-SHA1: b3ea91e208bc9b79d3ae237152579286b1f923df
-SHA256: e11b3a4433f2812d7fbdb6f7ea87ab2cec47f76a06493b480a32f7201775c131
-Priority: optional
-Homepage: https://github.com/gohugoio/hugo
-Description: A fast and flexible Static Site Generator written in Go.
-
-Package: hugo
 Version: 0.172.4
 Architecture: amd64
 Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
@@ -706,6 +692,20 @@ Size: 22867098
 MD5sum: c8b0375a8999a4b70a1f88f8cd85cf60
 SHA1: 2c02402557ff66b913bb981416dbc16a914c870c
 SHA256: 17c51531540beee8f016686b9b17bc0d73b1870e1ba74a818c54598ab2fb13b6
+Priority: optional
+Homepage: https://github.com/gohugoio/hugo
+Description: A fast and flexible Static Site Generator written in Go.
+
+Package: hugo
+Version: 0.173.1
+Architecture: amd64
+Maintainer: Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
+Installed-Size: 62612
+Filename: ./hugo_0.173.1_amd64.deb
+Size: 22900150
+MD5sum: 86b110c7dc4df683ff16762fb57a13d7
+SHA1: 1feadbf24f3c10871760a74357557b8f599736bb
+SHA256: b3e0fe7eb335d543c22eda01a6c47d8feacf014747f44259fb77aab12d4f1125
 Priority: optional
 Homepage: https://github.com/gohugoio/hugo
 Description: A fast and flexible Static Site Generator written in Go.
@@ -1248,30 +1248,6 @@ Description: general markup converter
   external programs such as pdflatex or wkhtmltopdf).
 
 Package: pixelflasher
-Version: 12.3.1.0
-Architecture: amd64
-Maintainer: Tommy Miland <tmiland@tmiland.com>
-Installed-Size: 165408
-Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
- libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
- libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
- libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
- libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
- libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
- libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
- libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
-Recommends: android-sdk-platform-tools
-Filename: ./pixelflasher_12.3.1.0_amd64.deb
-Size: 2678
-MD5sum: cc027933eeeaf56ae3b9d8defbf6fde6
-SHA1: 318da8a45ef4670a8e6cb2708637a9acb6e688ce
-SHA256: 93d4a1f39a2dd97b108f4dd2670543d94cd34279be98e97919ebfd0ed00fc3f9
-Section: utils
-Priority: optional
-Homepage: https://github.com/badabing2005/PixelFlasher
-Description: Android firmware flashing GUI for Pixel devices
-
-Package: pixelflasher
 Version: 12.3.2.0
 Architecture: amd64
 Maintainer: Tommy Miland <tmiland@tmiland.com>
@@ -1314,6 +1290,30 @@ Size: 2674
 MD5sum: 78424627d3d0a863bfaa1edd00a26266
 SHA1: ac30cfdc9d842caf64295ba491842d69284a3905
 SHA256: 60a3fc9ace765e01960569bc4d03b30bc438fef49a31ff5ee00165b12bc390e6
+Section: utils
+Priority: optional
+Homepage: https://github.com/badabing2005/PixelFlasher
+Description: Android firmware flashing GUI for Pixel devices
+
+Package: pixelflasher
+Version: 12.4.0.0
+Architecture: amd64
+Maintainer: Tommy Miland <tmiland@tmiland.com>
+Installed-Size: 165432
+Depends: libc6 (>= 2.35), libgcc-s1, libstdc++6, zlib1g, libglib2.0-0,
+ libgtk-3-0, libgdk-pixbuf-2.0-0, libpango-1.0-0, libcairo2, libfontconfig1,
+ libfreetype6, libdbus-1-3, libsecret-1-0, libnotify4, libx11-6, libx11-xcb1,
+ libxcb1, libxcb-cursor0, libxcb-icccm4, libxcb-image0, libxcb-keysyms1,
+ libxcb-randr0, libxcb-render0, libxcb-render-util0, libxcb-shape0,
+ libxcb-xinerama0, libxcb-xkb1, libxkbcommon0, libxkbcommon-x11-0, libgl1,
+ libegl1, libsm6, libice6, libxi6, libxtst6, libdrm2, libgbm1,
+ libwayland-client0, libexpat1, libuuid1, libbz2-1.0, liblzma5
+Recommends: android-sdk-platform-tools
+Filename: ./pixelflasher_12.4.0.0_amd64.deb
+Size: 2678
+MD5sum: 17ec774ca57a2d295f00d98533325461
+SHA1: 10fb2c351c337d14ac2a4269937f42ba73ee5b5f
+SHA256: 5a58976146e04161fb426d1bf1d60e8606ddb635dfdba4770c1f2e138c351bda
 Section: utils
 Priority: optional
 Homepage: https://github.com/badabing2005/PixelFlasher
@@ -1488,26 +1488,6 @@ Description: Debloat and tune Android TV devices via ADB.
  Shield Optimizer is a cross-platform tool for debloating and tuning Nvidia Shield TV, Onn 4K Pro, Chromecast with Google TV, and other Android TV devices. v2 is a Rust/Tauri rewrite of the original PowerShell script.
 
 Package: siyuan
-Version: 3.8.11
-Architecture: amd64
-Maintainer: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
-Installed-Size: 771443
-Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
-Recommends: libappindicator3-1
-Filename: ./siyuan_3.8.11_amd64.deb
-Size: 2536
-MD5sum: ae258e39cb5b8b7b911e972cb481d01f
-SHA1: e7877a3917d90d9c1b2a168240d4e40b0aef3388
-SHA256: e8487533e56be3e7c699ae70223590152259ce13ecc8320c5195614a3460ccbb
-Section: default
-Priority: optional
-Homepage: https://b3log.org/siyuan
-Description:
-  From thought to insight, with agents
-License: unknown
-Vendor: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
-
-Package: siyuan
 Version: 3.8.12
 Architecture: amd64
 Maintainer: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
@@ -1539,6 +1519,26 @@ Size: 2852
 MD5sum: 2685110dd15e6dfa5f35e111c8418472
 SHA1: e2c49c1e62763ae1de76af75fda7627d79c12c3f
 SHA256: b6af40c7b3fdc40a8582b3c13ce5985428125b919c89647e88f2cd498c3cf18e
+Section: default
+Priority: optional
+Homepage: https://b3log.org/siyuan
+Description:
+  From thought to insight, with agents
+License: unknown
+Vendor: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
+
+Package: siyuan
+Version: 3.9.1
+Architecture: amd64
+Maintainer: Yunnan Liandi Technology Co., Ltd. <845765@qq.com>
+Installed-Size: 789368
+Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
+Recommends: libappindicator3-1
+Filename: ./siyuan_3.9.1_amd64.deb
+Size: 2854
+MD5sum: c99a89fcc2d93d56468b2903c69c46c3
+SHA1: c572511f1d42990b0ba14cd8f69e07ad51bd820a
+SHA256: 3776fd04b650643b8a8589a9826ca84ec85a3ccea47b23c96494c70a07dd546b
 Section: default
 Priority: optional
 Homepage: https://b3log.org/siyuan
