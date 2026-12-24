@@ -1719,21 +1719,6 @@ Description: modern, lightweight SSH connection manager
  for Linux and macOS, with an integrated terminal and SFTP file manager.
 
 Package: stirling-pdf
-Version: 3.6.0
-Architecture: amd64
-Maintainer: Stirling-PDF Contributors
-Installed-Size: 318560
-Depends: libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: ./stirling-pdf_3.6.0_amd64.deb
-Size: 2268
-MD5sum: d307db60cc62d525b28130ae0857cf10
-SHA1: 60bc80945cd13be50f381236899a9ebcddb2d5b3
-SHA256: 4414f68544616ac826c9c433219c77b21256e04ae5e5f849051927080c55185a
-Priority: optional
-Description: Stirling-PDF Desktop Application
- (none)
-
-Package: stirling-pdf
 Version: 3.6.1
 Architecture: amd64
 Maintainer: Stirling-PDF Contributors
@@ -1759,6 +1744,21 @@ Size: 2264
 MD5sum: b8f4608e2b61e632d703ff0d0110296a
 SHA1: ebb8a5d98191515be48699984bcbf197ff069f1b
 SHA256: e478e732e1b20b3a3c31d0af47164905724927b72fa9f3fdc0d9b77783b94af6
+Priority: optional
+Description: Stirling-PDF Desktop Application
+ (none)
+
+Package: stirling-pdf
+Version: 3.6.3
+Architecture: amd64
+Maintainer: Stirling-PDF Contributors
+Installed-Size: 350038
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: ./stirling-pdf_3.6.3_amd64.deb
+Size: 2266
+MD5sum: 37016452915ad6ae2afa3157ef218657
+SHA1: 92f53b86772e0e3b44354bec9cb0b7bc4cd2ce44
+SHA256: 1f4e26b876eb7b39c26c8ebca552dd17f53cfe37310553ebb499d9f99085a7cf
 Priority: optional
 Description: Stirling-PDF Desktop Application
  (none)
