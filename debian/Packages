@@ -923,22 +923,6 @@ Description: Logitech device configurator for Linux
  Supports KDE Plasma 6 and GNOME 42+ Wayland.
 
 Package: mango-disk
-Version: 3.0.0
-Architecture: amd64
-Maintainer: harry0703
-Installed-Size: 59118
-Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: ./mango-disk_3.0.0_amd64.deb
-Size: 19266478
-MD5sum: 4abb8068b76830ae87aa44ee4bf7eb2c
-SHA1: f32728c70127241eb80c704923d8776651fef9a8
-SHA256: fc72203246352b6ebf53921484f891f5fbcd3543d858d4243548966da7e674a0
-Priority: optional
-Homepage: https://mangodisk.app
-Description: MangoDisk cross-platform disk space manager
- (none)
-
-Package: mango-disk
 Version: 3.0.1
 Architecture: amd64
 Maintainer: harry0703
@@ -965,6 +949,22 @@ Size: 19350848
 MD5sum: 60f02a6444b8389014a9e3a645118fc0
 SHA1: 9970fb0547e44e4d848535f40d9fad01a8518fc7
 SHA256: 9e5f60b057ce649fdecf5839f116382967b3bbe809283adc5b809450bf938f35
+Priority: optional
+Homepage: https://mangodisk.app
+Description: MangoDisk cross-platform disk space manager
+ (none)
+
+Package: mango-disk
+Version: 3.0.3
+Architecture: amd64
+Maintainer: harry0703
+Installed-Size: 59686
+Depends: libayatana-appindicator3-1, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: ./mango-disk_3.0.3_amd64.deb
+Size: 19422356
+MD5sum: d8ce8793bb6c9059ce4f54f443a6c785
+SHA1: cdccab9071c72e3b913285559ac81d702a251192
+SHA256: 3e869067e9b8c51de6c05cb80ca308f027e93ab254fa302afb398805db4a31ec
 Priority: optional
 Homepage: https://mangodisk.app
 Description: MangoDisk cross-platform disk space manager
