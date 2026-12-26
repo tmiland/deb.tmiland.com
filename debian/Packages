@@ -494,21 +494,6 @@ Homepage: https://github.com/Maldela/fancontrol-gui
 Description: GUI for the fancontrol (lm-sensors) fan-control daemon
 
 Package: fzf
-Version: 0.74.5
-Architecture: amd64
-Maintainer: Junegunn Choi <junegunn.c@gmail.com>
-Installed-Size: 5485
-Filename: ./fzf_0.74.5_amd64.deb
-Size: 2320404
-MD5sum: c32c346fc5f76c84f30486861e550cc0
-SHA1: 91bcfff9db32d6b7b63167f4424a542b8e969a2d
-SHA256: 0f9f693c12eeabf776c05430e082bda62dac8207fdc85ae3d1b06ac27daedec7
-Section: utils
-Priority: optional
-Homepage: https://github.com/junegunn/fzf
-Description: Command-line fuzzy finder
-
-Package: fzf
 Version: 0.75.0
 Architecture: amd64
 Maintainer: Junegunn Choi <junegunn.c@gmail.com>
@@ -533,6 +518,21 @@ Size: 2405150
 MD5sum: 3aa5a3df3c81a1ab1d3d4d5ad8719572
 SHA1: ccc6b0af5fafd956860f7a9b978c86c445076c56
 SHA256: 9b6b395ba4ac7d71ef75542a79865006bbb3f041ae5ae6858917218ed9e15f07
+Section: utils
+Priority: optional
+Homepage: https://github.com/junegunn/fzf
+Description: Command-line fuzzy finder
+
+Package: fzf
+Version: 0.77.0
+Architecture: amd64
+Maintainer: Junegunn Choi <junegunn.c@gmail.com>
+Installed-Size: 5750
+Filename: ./fzf_0.77.0_amd64.deb
+Size: 2447186
+MD5sum: 56aef0de9188d1072aafce1bc1f28879
+SHA1: bced47b138facee2c3fd0953bd783037fbfcd25b
+SHA256: 09130aad69467d7a481b665404d428adb264745921fc15cdd8069fa1ab2a04c6
 Section: utils
 Priority: optional
 Homepage: https://github.com/junegunn/fzf
